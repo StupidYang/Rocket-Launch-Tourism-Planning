@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-11-29T00:38:03.071Z",
+  "last_attempt_at": "2026-11-30T00:23:47.043Z",
   "checked_at": "2026-10-13T04:09:00Z",
-  "content_updated_at": "2026-11-29T00:38:03.071Z",
+  "content_updated_at": "2026-11-30T00:23:47.043Z",
   "check_status": "partial",
   "scope": "未来60天与2027中国境内发射及北京出发旅游；海南优先，含酒泉及其他国内场址；公开线索不代表全国完整任务清单",
   "items": [
@@ -466,6 +466,23 @@
           "published_at": "2026-09-25"
         }
       ]
+    },
+    {
+      "id": "lijian-2-parallel-assembly",
+      "name": "力箭二号遥三、遥四 · 总装进展",
+      "kind": "生产进展 / 持续观察，不计发次",
+      "target_window": "无已公布飞行日期",
+      "site": "待任务公告",
+      "access_status": "当次公众观礼未核实",
+      "checked_at": "2026-11-30T00:23:47.043Z",
+      "note": "中科宇航11月23日通报两发运载火箭正在并行总装。公告未给出对应载荷、发射时间、实际场址或观礼安排，不能按此前力箭二号任务场址推断，也不计作已确认2027发次。",
+      "sources": [
+        {
+          "title": "中科宇航：力箭二号进入多发并行总装阶段",
+          "url": "https://www.cas-space.com/article/630.html",
+          "published_at": "2026-11-23"
+        }
+      ]
     }
   ],
   "national_watchlist": [
@@ -887,6 +904,28 @@
           "title": "新华社：我国成功发射遥感五十号04星",
           "url": "https://www3.xinhuanet.com/tech/20261127/40ede3a652f1429fa3fbfaee70a2e416/c.html",
           "published_at": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "id": "cz6c-y3-20261129",
+      "ll2_id": "13270554-4bdb-42ae-916f-1bb54492204f",
+      "name": "长征六号丙遥三 · 一箭四星",
+      "confirmed": true,
+      "country_code": "CHN",
+      "occurred_at": "2026-11-29T03:53:00Z",
+      "checked_at": "2026-11-30T00:23:47.043Z",
+      "result_text": "北京时间11月29日11:53，长征六号丙遥三在太原卫星发射中心成功发射，天基云技术验证01、02星和中科卫星12、13星进入预定轨道。第三方待发记录已移出；以上结果以新华社及中科院公开材料为准，不再作为观礼候选。",
+      "sources": [
+        {
+          "title": "新华社：长征六号丙遥三一箭四星发射成功",
+          "url": "https://www.xinhuanet.com/tech/20261129/607dbce17bf640bab3823dee8deb9d37/c.html",
+          "published_at": "2026-11-29"
+        },
+        {
+          "title": "中国科学院转载：中国天基云技术验证双星成功发射",
+          "url": "https://www.cas.cn/cm/202611/t20261129_5125236.shtml",
+          "published_at": "2026-11-29"
         }
       ]
     }
