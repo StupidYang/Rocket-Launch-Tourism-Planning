@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-01T00:39:09Z",
+  "last_attempt_at": "2026-12-02T00:17:12.906Z",
   "checked_at": "2026-10-13T04:09:00Z",
-  "content_updated_at": "2026-12-01T00:39:09Z",
+  "content_updated_at": "2026-12-02T00:17:12.906Z",
   "check_status": "partial",
   "scope": "未来60天与2027中国境内发射及北京出发旅游；海南优先，含酒泉及其他国内场址；公开线索不代表全国完整任务清单",
   "items": [
@@ -305,23 +305,17 @@
           "title": "海阳：太原中心执行海上发射",
           "url": "https://www.haiyang.gov.cn/art/2024/1/19/art_50097_2933633.html",
           "published_at": "2024-01-19"
-        }
-      ],
-      "checked_at": "2026-10-13T06:06:00Z",
-      "booking_route": "先查海阳文旅与当次海事安全通告，实际可见岸线确认后再咨询当地正规服务。",
-      "booking_scope": "site",
-      "booking_sources": [
-        {
-          "title": "海阳：海上发射相关介绍",
-          "url": "https://www.haiyang.gov.cn/art/2024/11/13/art_111793_25.html",
-          "published_at": "2024-11-13"
         },
         {
-          "title": "海阳：太原中心执行海上发射",
-          "url": "https://www.haiyang.gov.cn/art/2024/1/19/art_50097_2933633.html",
-          "published_at": "2024-01-19"
+          "title": "山东海事局：海阳总装、日照附近海域发射（历史案例）",
+          "url": "https://www.sd.msa.gov.cn/art/2026/10/22/art_1443_1832039.html",
+          "published_at": "2026-10-22"
         }
-      ]
+      ],
+      "checked_at": "2026-12-02T00:17:12.906Z",
+      "booking_route": "先确认当次发射海域，再查对应沿海地区的海事与交通通告。核实岸上可见性和合法开放后，再向当地正规渠道确认当次预约、余位与退改。",
+      "booking_scope": "site",
+      "booking_sources": []
     },
     {
       "site": "西昌",
@@ -356,7 +350,7 @@
       "booking_sources": []
     }
   ],
-  "check_note": "12月1日部分核查：核对江门海事局发射禁航与广东海事局落区通告的公开转载。保留广东任务关联为研判，不改第三方预报时间；未发现当次公开观礼确认。",
+  "check_note": "12月2日部分核查：中科宇航确认力箭一号遥十七已在广东附近海域发射成功；酒泉12月2日晚保持第三方线索，文昌12月9日与10日预估冲突，未核到两场的正式窗口或当次观礼开放。未完成所有年度候选复核。",
   "watchlist": [
     {
       "id": "qingzhou",
@@ -928,6 +922,28 @@
           "published_at": "2026-11-29"
         }
       ]
+    },
+    {
+      "id": "kinetica-1-y17-20261201",
+      "ll2_id": "8b46d360-6b3b-423f-9036-d5568e485624",
+      "name": "力箭一号遥十七 · 天罡系统01组",
+      "confirmed": true,
+      "country_code": "CHN",
+      "occurred_at": "2026-12-01T01:49:00Z",
+      "checked_at": "2026-12-02T00:17:12.906Z",
+      "result_text": "中科宇航确认北京时间12月1日09:49在广东附近海域发射，成功送三颗天罡系统01组卫星入轨。该型号首次成功海上发射。",
+      "sources": [
+        {
+          "title": "中科宇航：力箭一号首次海上发射任务成功",
+          "url": "https://www.cas-space.com/article/632.html",
+          "published_at": "2026-12-01"
+        },
+        {
+          "title": "LL2同一稳定ID：成功发射（第三方）",
+          "url": "https://ll.thespacedevs.com/2.3.0/launches/8b46d360-6b3b-423f-9036-d5568e485624/?format=api",
+          "published_at": null
+        }
+      ]
     }
   ],
   "near_annotations": [
@@ -1104,9 +1120,9 @@
       "valid_from": "2026-12-10",
       "valid_through": "2026-12-10",
       "review_by": "2026-12-04T00:00:00Z",
-      "checked_at": "2026-11-29T00:36:12Z",
+      "checked_at": "2026-12-02T00:17:12.906Z",
       "evidence_level": "第三方小时级预报；官方窗口待确认",
-      "note": "仓库11月28日19:58 UTC完整LL2快照仍列北京时间12月10日（周四）下午、海南商业2号工位，小时级TBC；海口本地宝也仅称12月10日左右。未核到正式日级窗口、载荷组号或当次开放。若预报不变，周四晚抵达将错过。",
+      "note": "12月2日核查：LL2同一稳定ID仍列12月10日（周四）下午海南商业2号工位、小时级TBC；海口本地宝的12月表仍写10日左右，而总表改列9日左右，WenchangSpace也列9日下午。尚无运营方确认，也不能据此认定两个日期一定对应同一场；不新增重复任务。两种估计均不支持周四晚抵达观礼。",
       "access_status": "已查到商家挂牌；当次可下单日期、余位、成团、实际集合与发射改期退款未核实",
       "booking_note": "11月29日复核去哪儿商品页：海口出发的指定选项只含火箭之眼门票，不含发射场、瑶光或文昌航天观礼中心；另有琼海出发的火箭之眼和瑶光商品。若选择12月10日为使用日，网页所列主动取消免手续费截止为12月9日12:00，之后费用上升；这不是因发射推迟或取消的退款承诺。先核对当次团期、实际集合、资格审核、通行与延期退款。",
       "sources": [
@@ -1114,11 +1130,6 @@
           "title": "LL2同一任务（依据仓库11月28日19:58 UTC完整快照；非官宣）",
           "url": "https://github.com/StupidYang/Rocket-Launch-Tourism-Planning/commit/05cf8302a7b804464f30224afad831c91b8a7704",
           "published_at": "2026-11-29"
-        },
-        {
-          "title": "海口本地宝：预计12月10日左右（第三方）",
-          "url": "https://m.haikou.bendibao.com/news/45860.shtm?src=amap",
-          "published_at": "2026-11-23"
         },
         {
           "title": "去哪儿聚合页（11月26日曾见商品线索，27日当前席位无法核实）",
@@ -1138,6 +1149,26 @@
         {
           "title": "去哪儿商家页：琼海出发·瑶光（挂牌非余位，2026-11-29核查）",
           "url": "https://piao.qunar.com/daytrip/detail_3992462.html?productId=4052681949&st=a3clM0QlRTYlOTYlODclRTYlOTglOEMlMjZpZCUzRDg0MTYwMDQ1JTI2dHlwZSUzRDElMjZpZHglM0Q0JTI2cXQlM0RudWxsJTI2YXBrJTNEMCUyNnNjJTNET05FREFZX1RPVVIlMjZ1ciUzRCVFNiU5NiU4NyVFNiU5OCU4QyUyNmxyJTNEJUU2JTk2JTg3JUU2JTk4JThD",
+          "published_at": null
+        },
+        {
+          "title": "LL2同一稳定ID：12月10日下午为第三方预报",
+          "url": "https://ll.thespacedevs.com/2.3.0/launches/5ce59e3a-c343-430f-ae4e-e608ba536754/?format=api",
+          "published_at": null
+        },
+        {
+          "title": "WenchangSpace：12月9日下午为非官方预计",
+          "url": "https://wenchangspace.com/zh-CN/wenchang",
+          "published_at": null
+        },
+        {
+          "title": "海口本地宝12月表：12月10日左右为第三方预计",
+          "url": "https://haikou.bendibao.com/news/20261119/86195.shtm",
+          "published_at": "2026-11-19"
+        },
+        {
+          "title": "海口本地宝总表：12月9日左右为第三方预计",
+          "url": "https://m.haikou.bendibao.com/news/45860.shtm?src=amap",
           "published_at": null
         }
       ],
@@ -1182,11 +1213,11 @@
       "pad_contains": "Launch Area 95A",
       "valid_from": "2026-12-02",
       "valid_through": "2026-12-02",
-      "review_by": "2026-12-02T00:00:00Z",
-      "checked_at": "2026-11-28T00:47:28Z",
+      "review_by": "2026-12-03T00:00:00Z",
+      "checked_at": "2026-12-02T00:17:12.906Z",
       "evidence_level": "第三方小时级预报；任务身份与官方窗口待确认",
       "site_note": "LL2暂列酒泉95A工位；实际任务、型号与场址须官方复核",
-      "note": "仓库11月27日21:14 UTC完整LL2快照显示该稳定ID从12月1日移至北京时间12月2日（周三）晚间，精度仍为小时级。Go是追踪器状态，不是官方官宣；型号、载荷和当次观礼未核。原11月13日窗口作历史背景，不恢复为发射计划。",
+      "note": "12月2日复核：LL2仍列北京时间12月2日（周三）晚间，晨昏线称窗口来自航行通告。窗口、型号、载荷和实际工位均未见运营方公告；不把追踪器状态或报告中的分钟当作官宣。预报结束而未有结果证据时按待核处理。",
       "access_status": "当次公众观礼、集合与资格审核未核实",
       "booking_note": "不要按跟踪器时刻购买不可退交通；如有正规观礼渠道，先核实该场次、地点、准入和延期退款。",
       "sources": [
@@ -1209,6 +1240,16 @@
           "title": "LL2同一稳定ID（依据11月27日21:14 UTC完整快照；第三方）",
           "url": "https://github.com/StupidYang/Rocket-Launch-Tourism-Planning/commit/407e4d39be9f267b03ad9445a4fbf6507aa20a2f",
           "published_at": "2026-11-27"
+        },
+        {
+          "title": "晨昏线W48周报：航行通告所示窗口为第三方线索",
+          "url": "https://www.chxlive.com/news/weekly/2026-W48",
+          "published_at": "2026-11-29"
+        },
+        {
+          "title": "LL2同一稳定ID：12月2日晚（第三方）",
+          "url": "https://ll.thespacedevs.com/2.3.0/launches/e2523821-9760-4cb4-ad1f-7ce2e30419bd/?format=api",
+          "published_at": null
         }
       ],
       "status_checked_at": "2026-11-28T00:47:28Z",
@@ -1260,10 +1301,10 @@
       "valid_through": "2026-12-01",
       "review_by": "2026-12-02T00:00:00Z",
       "checked_at": "2026-12-01T00:39:09Z",
-      "evidence_level": "第三方小时级预报；南海禁航有公开转载，具体任务身份为研判",
-      "note": "LL2同一条目列海阳东方航天港及南海工位。11月29日江门海事局粤航警874/26的公开转载显示，广东附近南海部分海域11月30日0时至12月1日12时（北京时间）因火箭发射禁航。与中科宇航公布的广东附近首次海上任务方向相符，支持但不能确认该条目是遥十七；通告未点名运营方或型号。山东另有遥十六备发，不能混为同一场。禁航不是点火时刻，也不能证明任务已发射或岸上可见。",
-      "access_status": "当次合法岸上观礼点、通行及预约均未核实",
-      "booking_note": "不按海阳或某条广东岸线订不可退交通。等待当次运营方与沿岸地方公告，分别核对实际海域、岸上可见性、准入及交通。",
+      "evidence_level": "运营方确认已完成，旧预报归档",
+      "note": "已完成：中科宇航确认北京时间12月1日09:49，力箭一号遥十七在广东附近海域发射，三颗天罡系统01组卫星入轨。此前禁航转载仅作历史线索，不能视为当次岸上可见、通行或预约依据。遥十六在山东附近备发是另一任务。",
+      "access_status": "任务已完成，历史资料",
+      "booking_note": "本场已结束；旧禁航时段、观礼与通行线索不适用后续发射。",
       "sources": [
         {
           "title": "LL2第三方条目（依据仓库11月27日21:14 UTC快照）",
@@ -1289,12 +1330,18 @@
           "title": "北京日报转载央视军事：广东海事局南海残骸落区警告",
           "url": "https://news.sina.com.cn/c/2026-11-30/doc-inkapufa9951077.shtml",
           "published_at": "2026-11-30"
+        },
+        {
+          "title": "中科宇航：力箭一号首次海上发射任务成功",
+          "url": "https://www.cas-space.com/article/632.html",
+          "published_at": "2026-12-01"
         }
       ],
       "site_key": "sea",
       "pad_contains": "South China Sea",
-      "site_name": "实际任务待核（广东附近南海有禁航通告）",
-      "site_note": "同一追踪记录的场址名列海阳，工位字段却指向南海；不能按海阳安排观礼。"
+      "site_name": "广东附近海域（运营方确认）",
+      "site_note": "运营方确认实际发射海域，旧追踪器港名不是实际发射地点。",
+      "status_checked_at": "2026-12-02T00:17:12.906Z"
     }
   ],
   "maritime_advisories": [

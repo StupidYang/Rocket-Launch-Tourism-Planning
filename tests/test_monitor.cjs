@@ -181,6 +181,10 @@ const hainanBooking=ed.viewing.find(v=>v.site.startsWith('文昌'));
 const jiuquanBooking=ed.viewing.find(v=>v.site.startsWith('酒泉'));
 assert.doesNotMatch(ex.bookingInfo({},hainanBooking).status+ex.bookingInfo({},hainanBooking).note,/11月6|11月9|3992462/);
 assert.doesNotMatch(ex.bookingInfo({},jiuquanBooking).status+ex.bookingInfo({},jiuquanBooking).note,/11月23|11月25|神舟二十四|97641052/);
+const seaBooking=ed.viewing.find(v=>v.site.includes('海阳'));
+assert.match(ex.bookingInfo({},seaBooking).note,/先确认当次发射海域/);
+assert.doesNotMatch(ex.bookingInfo({},seaBooking).note,/海阳文旅/);
+assert.equal(ex.bookingInfo({bookingNote:'只核实当次观礼',access:'当次未开放'},seaBooking).note,'只核实当次观礼');
 console.log('Mission-scoped booking, expired annotations and generic destination fallback passed');
 
 assert.equal(ex.parseState('').horizon,'60','New visitors should see near-term launches first');
