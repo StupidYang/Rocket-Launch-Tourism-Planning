@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-02T00:17:12.906Z",
+  "last_attempt_at": "2026-12-03T00:47:45Z",
   "checked_at": "2026-10-13T04:09:00Z",
-  "content_updated_at": "2026-12-02T00:17:12.906Z",
+  "content_updated_at": "2026-12-03T00:47:45Z",
   "check_status": "partial",
   "scope": "未来60天与2027中国境内发射及北京出发旅游；海南优先，含酒泉及其他国内场址；公开线索不代表全国完整任务清单",
   "items": [
@@ -350,7 +350,7 @@
       "booking_sources": []
     }
   ],
-  "check_note": "12月2日部分核查：中科宇航确认力箭一号遥十七已在广东附近海域发射成功；酒泉12月2日晚保持第三方线索，文昌12月9日与10日预估冲突，未核到两场的正式窗口或当次观礼开放。未完成所有年度候选复核。",
+  "check_note": "12月3日部分核查：新华社确认酒泉12月2日快舟十一号遥十发射成功，已转历史；文昌仍有12月9日、10日互相冲突的预估，未核到官方窗口或当次观礼开放。未完成所有年度候选复核。",
   "watchlist": [
     {
       "id": "qingzhou",
@@ -944,6 +944,23 @@
           "published_at": null
         }
       ]
+    },
+    {
+      "id": "kz11-y10-20261202",
+      "ll2_id": "e2523821-9760-4cb4-ad1f-7ce2e30419bd",
+      "name": "快舟十一号遥十 · 迪迩六号、迪迩十一号组合体",
+      "confirmed": true,
+      "country_code": "CHN",
+      "occurred_at": "2026-12-02T11:56:00Z",
+      "checked_at": "2026-12-03T00:47:45Z",
+      "result_text": "新华社确认北京时间12月2日19:56在酒泉卫星发射中心发射，组合体顺利进入预定轨道。按火箭型号、场址和实际时刻对应LL2旧预报；具体工位与公众观礼未核实",
+      "sources": [
+        {
+          "title": "新华社：迪迩六号、迪迩十一号空间试验器组合体发射成功",
+          "url": "https://www.news.cn/tech/20261202/d99c918ffd514c799cd216250b94bea9/c.html",
+          "published_at": "2026-12-02"
+        }
+      ]
     }
   ],
   "near_annotations": [
@@ -1204,56 +1221,6 @@
         }
       ],
       "status_checked_at": "2026-11-06T00:15:01Z"
-    },
-    {
-      "ll2_id": "e2523821-9760-4cb4-ad1f-7ce2e30419bd",
-      "name": "快舟十一号（型号待核）· 未知载荷",
-      "aliases": "Kuaizhou 11 ExPace 航行通告",
-      "site_key": "jiuquan",
-      "pad_contains": "Launch Area 95A",
-      "valid_from": "2026-12-02",
-      "valid_through": "2026-12-02",
-      "review_by": "2026-12-03T00:00:00Z",
-      "checked_at": "2026-12-02T00:17:12.906Z",
-      "evidence_level": "第三方小时级预报；任务身份与官方窗口待确认",
-      "site_note": "LL2暂列酒泉95A工位；实际任务、型号与场址须官方复核",
-      "note": "12月2日复核：LL2仍列北京时间12月2日（周三）晚间，晨昏线称窗口来自航行通告。窗口、型号、载荷和实际工位均未见运营方公告；不把追踪器状态或报告中的分钟当作官宣。预报结束而未有结果证据时按待核处理。",
-      "access_status": "当次公众观礼、集合与资格审核未核实",
-      "booking_note": "不要按跟踪器时刻购买不可退交通；如有正规观礼渠道，先核实该场次、地点、准入和延期退款。",
-      "sources": [
-        {
-          "title": "LL2原始任务记录（依据仓库11月9日22:19 UTC完整快照核对；小时精度）",
-          "url": "https://ll.thespacedevs.com/2.3.0/launches/e2523821-9760-4cb4-ad1f-7ce2e30419bd/",
-          "published_at": "2026-11-09"
-        },
-        {
-          "title": "Space Launch Now：依航行通告新增；载荷与火箭身份极不确定（第三方更新说明）",
-          "url": "https://spacelaunchnow.app/launch/kuaizhou-11-unknown-payload/",
-          "published_at": "2026-11-09"
-        },
-        {
-          "title": "LL2同一稳定ID：11月待定，原NOTAM取消（第三方更新；非任务取消）",
-          "url": "https://ll.thespacedevs.com/2.3.0/launches/e2523821-9760-4cb4-ad1f-7ce2e30419bd/?format=api",
-          "published_at": "2026-11-12"
-        },
-        {
-          "title": "LL2同一稳定ID（依据11月27日21:14 UTC完整快照；第三方）",
-          "url": "https://github.com/StupidYang/Rocket-Launch-Tourism-Planning/commit/407e4d39be9f267b03ad9445a4fbf6507aa20a2f",
-          "published_at": "2026-11-27"
-        },
-        {
-          "title": "晨昏线W48周报：航行通告所示窗口为第三方线索",
-          "url": "https://www.chxlive.com/news/weekly/2026-W48",
-          "published_at": "2026-11-29"
-        },
-        {
-          "title": "LL2同一稳定ID：12月2日晚（第三方）",
-          "url": "https://ll.thespacedevs.com/2.3.0/launches/e2523821-9760-4cb4-ad1f-7ce2e30419bd/?format=api",
-          "published_at": null
-        }
-      ],
-      "status_checked_at": "2026-11-28T00:47:28Z",
-      "previous_note": "11月13日复核：LL2同一稳定ID于11月12日15:55 UTC更新为Month精度、TBD状态，11月30日为月末占位，不是新发射日期。追踪器11月12日15:54 UTC更新说明称原航行通告取消、推迟至11月待定（Delayed to November TBD with cancellation of NOTAMs）；这是第三方判断，不代表任务取消或已成功发射。旧11月13日凌晨小时级预报已撤回，Space Launch Now仍可见旧缓存，不能据此继续安排当日观礼。快舟十一号、未知载荷与酒泉95A仍为追踪器暂定标签，官方任务、型号、载荷、实际场址及新窗口待确认。保留原有效期和已过复核期限，仅作变更背景，不恢复近期研判。"
     },
     {
       "ll2_id": "e0a11eb1-0bda-4872-b36b-140247fd5c60",

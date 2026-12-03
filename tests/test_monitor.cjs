@@ -197,3 +197,12 @@ assert.doesNotMatch(ex.editorialStatus({check_status:'partial'}),/完整|全部/
 const timestampRecord=ex.combine({items:[row('Year',{id:'timestamp-test',china:true,name:'时间测试',source_updated_at:'2026-10-10T01:00:00Z',category:'state'})]},{}).find(r=>r.id==='ll2-timestamp-test');
 assert.equal(timestampRecord.checked,'2026-10-10T01:00:00Z','LL2 source time must not be replaced by editorial content-change time');
 console.log('Near-term default, explicit annual deep links and honest timestamp labels passed');
+
+// A stale schedule entry may coexist with an independently verified history record.
+const staleJiuquanId='e2523821-9760-4cb4-ad1f-7ce2e30419bd';
+const jiuquanCheck=Date.parse('2026-12-03T00:47:45Z');
+const staleJiuquan=row('Hour',{id:staleJiuquanId,net:'2026-12-02T11:55:00Z',window_start:'2026-12-02T11:48:00Z',window_end:'2026-12-02T12:33:00Z',china:true,hainan:false,site:'Jiuquan Satellite Launch Center'});
+const jiuquanHistory=ex.recentOutcomes(ed,jiuquanCheck).filter(r=>r.ll2_id===staleJiuquanId);
+assert.equal(jiuquanHistory.length,1);
+assert.equal(jiuquanHistory[0].occurred_at,'2026-12-02T11:56:00Z');
+assert.equal(ex.combine({items:[staleJiuquan]},ed,{horizon:'60',now:jiuquanCheck}).some(r=>r.feed?.id===staleJiuquanId),false);
