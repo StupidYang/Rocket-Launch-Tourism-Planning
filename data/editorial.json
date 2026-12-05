@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-03T00:47:45Z",
+  "last_attempt_at": "2026-12-05T00:55:50Z",
   "checked_at": "2026-10-13T04:09:00Z",
-  "content_updated_at": "2026-12-03T00:47:45Z",
+  "content_updated_at": "2026-12-05T00:55:50Z",
   "check_status": "partial",
   "scope": "未来60天与2027中国境内发射及北京出发旅游；海南优先，含酒泉及其他国内场址；公开线索不代表全国完整任务清单",
   "items": [
@@ -1136,60 +1136,30 @@
       "pad_contains": "Commercial LC-2",
       "valid_from": "2026-12-10",
       "valid_through": "2026-12-10",
-      "review_by": "2026-12-04T00:00:00Z",
-      "checked_at": "2026-12-02T00:17:12.906Z",
-      "evidence_level": "第三方小时级预报；官方窗口待确认",
-      "note": "12月2日核查：LL2同一稳定ID仍列12月10日（周四）下午海南商业2号工位、小时级TBC；海口本地宝的12月表仍写10日左右，而总表改列9日左右，WenchangSpace也列9日下午。尚无运营方确认，也不能据此认定两个日期一定对应同一场；不新增重复任务。两种估计均不支持周四晚抵达观礼。",
-      "access_status": "已查到商家挂牌；当次可下单日期、余位、成团、实际集合与发射改期退款未核实",
-      "booking_note": "11月29日复核去哪儿商品页：海口出发的指定选项只含火箭之眼门票，不含发射场、瑶光或文昌航天观礼中心；另有琼海出发的火箭之眼和瑶光商品。若选择12月10日为使用日，网页所列主动取消免手续费截止为12月9日12:00，之后费用上升；这不是因发射推迟或取消的退款承诺。先核对当次团期、实际集合、资格审核、通行与延期退款。",
+      "review_by": "2026-12-08T00:00:00Z",
+      "checked_at": "2026-12-05T00:55:50Z",
+      "evidence_level": "第三方预报不一致；官方窗口待确认",
+      "note": "12月5日复核：LL2仍把12月10日列为待确认，原记录最后更新于11月20日。WenchangSpace和海口本地宝另列12月14日为文昌当地预估，无法核实是否与这条LL2记录属于同一场。没有查到任务方确认窗口，不把两个日期算作两次发射。",
+      "access_status": "未核实当次开放、余位或延期退款",
+      "booking_note": "先核对是哪一场、实际观礼点、集合和接驳，再向正规渠道确认余位与延期退款。此前预估和商品条款已过复核期限，不作为本次报名依据；不要按第三方日期锁定不可退交通。",
       "sources": [
         {
-          "title": "LL2同一任务（依据仓库11月28日19:58 UTC完整快照；非官宣）",
-          "url": "https://github.com/StupidYang/Rocket-Launch-Tourism-Planning/commit/05cf8302a7b804464f30224afad831c91b8a7704",
-          "published_at": "2026-11-29"
-        },
-        {
-          "title": "去哪儿聚合页（11月26日曾见商品线索，27日当前席位无法核实）",
-          "url": "https://touch.piao.qunar.com/touch/detail_1116574462.html?st=a3clM0QlRTYlOTklQUYlRTclODIlQjklRTklOTclQTglRTclQTUlQTglMjZpZCUzRDUyNTQ1NSUyNnR5cGUlM0QwJTI2aWR4JTNEMzA2JTI2cXQlM0RudWxsJTI2YXBrJTNEMyUyNnNjJTNEVE9VQ0glMjZ1ciUzRCVFNSU4NCU4QiVFNSVCNyU5RSUyNmxyJTNEJUU1JTg0JThCJUU1JUI3JTlFJTI2ZnQlM0QlN0IlN0Q%3D",
-          "published_at": null
-        },
-        {
-          "title": "去哪儿商家页：海口出发·火箭之眼指定选项（挂牌非余位，2026-11-29核查）",
-          "url": "https://piao.qunar.com/daytrip/detail_4395131.html?productId=595250974&st=a3clM0QlRTYlOTYlODclRTYlOTglOEMlMjZpZCUzRDg5MDczNjU1JTI2dHlwZSUzRDElMjZpZHglM0Q1JTI2cXQlM0RudWxsJTI2YXBrJTNEMCUyNnNjJTNET05FREFZX1RPVVIlMjZ1ciUzRCVFNiU5NiU4NyVFNiU5OCU4QyUyNmxyJTNEJUU2JTk2JTg3JUU2JTk4JThD",
-          "published_at": null
-        },
-        {
-          "title": "去哪儿商家页：琼海出发·火箭之眼（挂牌非余位，2026-11-29核查）",
-          "url": "https://piao.qunar.com/daytrip/detail_4206840.html?productId=1724348206&st=a3clM0QlRTYlOTYlODclRTYlOTglOEMlMjZpZCUzRDg2NjgwODk5JTI2dHlwZSUzRDElMjZpZHglM0Q4JTI2cXQlM0RudWxsJTI2YXBrJTNEMCUyNnNjJTNET05FREFZX1RPVVIlMjZ1ciUzRCVFNiU5NiU4NyVFNiU5OCU4QyUyNmxyJTNEJUU2JTk2JTg3JUU2JTk4JThD",
-          "published_at": null
-        },
-        {
-          "title": "去哪儿商家页：琼海出发·瑶光（挂牌非余位，2026-11-29核查）",
-          "url": "https://piao.qunar.com/daytrip/detail_3992462.html?productId=4052681949&st=a3clM0QlRTYlOTYlODclRTYlOTglOEMlMjZpZCUzRDg0MTYwMDQ1JTI2dHlwZSUzRDElMjZpZHglM0Q0JTI2cXQlM0RudWxsJTI2YXBrJTNEMCUyNnNjJTNET05FREFZX1RPVVIlMjZ1ciUzRCVFNiU5NiU4NyVFNiU5OCU4QyUyNmxyJTNEJUU2JTk2JTg3JUU2JTk4JThD",
-          "published_at": null
-        },
-        {
-          "title": "LL2同一稳定ID：12月10日下午为第三方预报",
+          "title": "LL2当前条目（第三方预报；12月10日，待确认）",
           "url": "https://ll.thespacedevs.com/2.3.0/launches/5ce59e3a-c343-430f-ae4e-e608ba536754/?format=api",
           "published_at": null
         },
         {
-          "title": "WenchangSpace：12月9日下午为非官方预计",
+          "title": "WenchangSpace：12月14日当地预估；无已确认官方窗口",
           "url": "https://wenchangspace.com/zh-CN/wenchang",
           "published_at": null
         },
         {
-          "title": "海口本地宝12月表：12月10日左右为第三方预计",
+          "title": "海口本地宝12月安排：12月14日左右（非官方，不视为独立确认）",
           "url": "https://haikou.bendibao.com/news/20261119/86195.shtm",
-          "published_at": "2026-11-19"
-        },
-        {
-          "title": "海口本地宝总表：12月9日左右为第三方预计",
-          "url": "https://m.haikou.bendibao.com/news/45860.shtm?src=amap",
           "published_at": null
         }
       ],
-      "previous_note": "LL2新增海南商业2号工位长征十二号任务，目标北京时间11月24日（周二）下午，小时级TBC，载荷组号待定。非官方窗口，不能合并成与20日必定连续两场。该目标晚于原周一返京硬截止，需要另算请假及改签成本，不建议为等第二场默认延长行程。"
+      "previous_note": "原核查的12月9日地方预报与历史商家条款已过复核期限。此前版本可在仓库历史中查阅。"
     },
     {
       "ll2_id": "711de6bc-f755-475b-a12f-ec5240da3a11",
