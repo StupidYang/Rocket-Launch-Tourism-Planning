@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-05T20:27:00Z",
+  "updated_at": "2026-12-06T07:27:52Z",
   "items": [
+    {
+      "at": "2026-12-06T07:27:52Z",
+      "id": "5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
+      "name": "Falcon 9 Block 5 | NROL-132",
+      "type": "removed",
+      "fields": [],
+      "china": false,
+      "hainan": false,
+      "net": "2026-12-05T21:00:00Z",
+      "precision": "Minute",
+      "country_code": "USA",
+      "site": "Vandenberg SFB, CA, USA"
+    },
     {
       "at": "2026-12-05T20:27:00Z",
       "id": "5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
@@ -6187,30 +6200,6 @@
       "precision": "Month",
       "country_code": "KOR",
       "site": "Sea Launch"
-    },
-    {
-      "at": "2026-10-21T21:41:29Z",
-      "id": "f11bdb77-9e69-4152-aabe-0b6cf7bf5798",
-      "name": "H3 | MBR Explorer",
-      "type": "changed",
-      "fields": [
-        "net",
-        "precision"
-      ],
-      "before": {
-        "net": "2028-03-31T00:00:00Z",
-        "precision": "Quarter 1"
-      },
-      "after": {
-        "net": "2028-03-03T00:00:00Z",
-        "precision": "Day"
-      },
-      "china": false,
-      "hainan": false,
-      "net": "2028-03-03T00:00:00Z",
-      "precision": "Day",
-      "country_code": "JPN",
-      "site": "Tanegashima Space Center, Japan"
     }
   ]
 }
