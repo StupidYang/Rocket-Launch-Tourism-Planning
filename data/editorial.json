@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-08T00:42:08Z",
+  "last_attempt_at": "2026-12-09T00:04:42.187Z",
   "checked_at": "2026-10-13T04:09:00Z",
-  "content_updated_at": "2026-12-08T00:42:08Z",
+  "content_updated_at": "2026-12-09T00:04:42.187Z",
   "check_status": "partial",
   "scope": "未来60天与2027中国境内发射及北京出发旅游；海南优先，含酒泉及其他国内场址；公开线索不代表全国完整任务清单",
   "items": [
@@ -1140,8 +1140,8 @@
       "checked_at": "2026-12-08T00:42:08Z",
       "evidence_level": "第三方预报改期；官方窗口待确认",
       "note": "12月8日复核：LL2于12月7日将同一条文昌计划由12月10日改至北京时间12月14日下午，仍为小时级预报。WenchangSpace和海口本地宝也暂列12月14日；日期一致不等于独立官宣。未核到运营方正式窗口；12月10日只是该条旧预报，不另计一发。",
-      "access_status": "未核实当次开放、余位或延期退款",
-      "booking_note": "可先核对12月14日对应的观礼点、接驳、余位和延期退款。商家预告不代表可订或有发射场通行资格；当次窗口和条款未核实前，不买不可退交通。",
+      "access_status": "有标注当次日期的商家观礼宣传；官方开放、实际余位及延期退款未核实",
+      "booking_note": "12月9日核到去哪儿页面已有标注12月14日的产品：海口出发的多平台团、琼海出发的火箭之眼团。网页宣传仅作咨询线索，未验证当日可选场次或库存；多平台宣传不代表含特定平台、发射场门票或管控区通行。先让卖方书面确认指定平台、集合接驳、实际余位及延期/取消退款，再考虑可退改交通。",
       "sources": [
         {
           "title": "LL2同一稳定ID：12月7日将预报从12月10日移至12月14日（第三方）",
@@ -1157,9 +1157,20 @@
           "title": "海口本地宝12月安排：12月14日左右（非官方，不视为独立确认）",
           "url": "https://haikou.bendibao.com/news/20261119/86195.shtm",
           "published_at": null
+        },
+        {
+          "title": "去哪儿：海口出发多平台团，商家宣传标注12月14日（未核可订或退改）",
+          "url": "https://piao.qunar.com/daytrip/detail_4395131.html?productId=595250974&st=a3clM0QlRTYlOTYlODclRTYlOTglOEMlMjZpZCUzRDg5MDczNjU1JTI2dHlwZSUzRDElMjZpZHglM0Q5JTI2cXQlM0RudWxsJTI2YXBrJTNEMCUyNnNjJTNET05FREFZX1RPVVIlMjZ1ciUzRCVFNiU5NiU4NyVFNiU5OCU4QyUyNmxyJTNEJUU2JTk2JTg3JUU2JTk4JThD",
+          "published_at": null
+        },
+        {
+          "title": "去哪儿：琼海出发火箭之眼团，商家宣传标注12月14日（未核可订或退改）",
+          "url": "https://piao.qunar.com/daytrip/detail_4206840.html?productId=1724348206&st=a3clM0QlRTYlOTYlODclRTYlOTglOEMlMjZpZCUzRDg2NjgwODk5JTI2dHlwZSUzRDElMjZpZHglM0Q3JTI2cXQlM0RudWxsJTI2YXBrJTNEMCUyNnNjJTNET05FREFZX1RPVVIlMjZ1ciUzRCVFNiU5NiU4NyVFNiU5OCU4QyUyNmxyJTNEJUU2JTk2JTg3JUU2JTk4JThD",
+          "published_at": null
         }
       ],
-      "previous_note": "12月5日曾记录LL2的12月10日预报与地方12月14日估计不一致；同一LL2记录现已改期，旧预报仅留作历史。"
+      "previous_note": "12月5日曾记录LL2的12月10日预报与地方12月14日估计不一致；同一LL2记录现已改期，旧预报仅留作历史。",
+      "booking_checked_at": "2026-12-09T00:04:42.187Z"
     },
     {
       "ll2_id": "711de6bc-f755-475b-a12f-ec5240da3a11",
