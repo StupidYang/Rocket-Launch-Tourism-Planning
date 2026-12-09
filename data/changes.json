@@ -1,6 +1,53 @@
 {
-  "updated_at": "2026-12-08T18:19:04Z",
+  "updated_at": "2026-12-09T11:15:23Z",
   "items": [
+    {
+      "at": "2026-12-09T11:15:23Z",
+      "id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
+      "name": "Falcon 9 Block 5 | NROL-53",
+      "type": "changed",
+      "fields": [
+        "net"
+      ],
+      "before": {
+        "net": "2026-12-10T14:01:00Z"
+      },
+      "after": {
+        "net": "2026-12-10T14:00:00Z"
+      },
+      "china": false,
+      "hainan": false,
+      "net": "2026-12-10T14:00:00Z",
+      "precision": "Minute",
+      "country_code": "USA",
+      "site": "Vandenberg SFB, CA, USA"
+    },
+    {
+      "at": "2026-12-09T11:15:23Z",
+      "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
+      "name": "Falcon 9 Block 5 | Starlink Group 15-19",
+      "type": "added",
+      "fields": [],
+      "china": false,
+      "hainan": false,
+      "net": "2026-12-21T20:30:00Z",
+      "precision": "Minute",
+      "country_code": "USA",
+      "site": "Vandenberg SFB, CA, USA"
+    },
+    {
+      "at": "2026-12-09T11:15:23Z",
+      "id": "2ac11595-3a3d-4ac6-952e-5d48d1c3df2a",
+      "name": "Electron | GDC Sword",
+      "type": "added",
+      "fields": [],
+      "china": false,
+      "hainan": false,
+      "net": "2027-12-31T00:00:00Z",
+      "precision": "Year",
+      "country_code": "NZL",
+      "site": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand"
+    },
     {
       "at": "2026-12-08T01:57:08Z",
       "id": "548df42c-ae26-4cc9-921a-f0042941911a",
@@ -6104,69 +6151,6 @@
       "at": "2026-10-23T11:36:05Z",
       "id": "d6615c37-dcef-45d1-96c1-3d1a5250bf13",
       "name": "Falcon 9 Block 5 | Telesat Lightspeed 3",
-      "type": "changed",
-      "fields": [
-        "net"
-      ],
-      "before": {
-        "net": "2026-12-31T00:00:00Z"
-      },
-      "after": {
-        "net": "2027-12-31T00:00:00Z"
-      },
-      "china": false,
-      "hainan": false,
-      "net": "2027-12-31T00:00:00Z",
-      "precision": "Year",
-      "country_code": "USA",
-      "site": "Cape Canaveral SFS, FL, USA"
-    },
-    {
-      "at": "2026-10-23T11:36:05Z",
-      "id": "adfc829a-6704-4d9e-b2ca-1068c38b2b83",
-      "name": "Falcon 9 Block 5 | Telesat Lightspeed 4",
-      "type": "changed",
-      "fields": [
-        "net"
-      ],
-      "before": {
-        "net": "2026-12-31T00:00:00Z"
-      },
-      "after": {
-        "net": "2027-12-31T00:00:00Z"
-      },
-      "china": false,
-      "hainan": false,
-      "net": "2027-12-31T00:00:00Z",
-      "precision": "Year",
-      "country_code": "USA",
-      "site": "Cape Canaveral SFS, FL, USA"
-    },
-    {
-      "at": "2026-10-23T11:36:05Z",
-      "id": "98b905bb-4060-40a2-b299-2773b6883203",
-      "name": "Falcon 9 Block 5 | Telesat Lightspeed 5",
-      "type": "changed",
-      "fields": [
-        "net"
-      ],
-      "before": {
-        "net": "2026-12-31T00:00:00Z"
-      },
-      "after": {
-        "net": "2027-12-31T00:00:00Z"
-      },
-      "china": false,
-      "hainan": false,
-      "net": "2027-12-31T00:00:00Z",
-      "precision": "Year",
-      "country_code": "USA",
-      "site": "Cape Canaveral SFS, FL, USA"
-    },
-    {
-      "at": "2026-10-23T11:36:05Z",
-      "id": "ad00f137-39e4-4780-be30-443020b2a5aa",
-      "name": "Falcon 9 Block 5 | Telesat Lightspeed 6",
       "type": "changed",
       "fields": [
         "net"
