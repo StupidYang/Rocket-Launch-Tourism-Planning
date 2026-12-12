@@ -2,7 +2,7 @@
   "schema_version": 1,
   "source": "The Space Devs / Launch Library 2",
   "source_url": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/?limit=100&mode=normal&hide_recent_previous=true",
-  "fetched_at": "2026-12-12T00:53:20Z",
+  "fetched_at": "2026-12-12T09:30:38Z",
   "source_count": 473,
   "fetched_count": 473,
   "pages": 5,
@@ -146,8 +146,8 @@
     },
     {
       "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
-      "name": "Falcon 9 Block 5 | USSF-xxx (\"R-8\")",
-      "mission": "USSF-xxx (\"R-8\")",
+      "name": "Falcon 9 Block 5 | USSF-491",
+      "mission": "USSF-491",
       "rocket": "Falcon 9 Block 5",
       "operator": "SpaceX",
       "operator_type": "Commercial",
@@ -163,13 +163,13 @@
       "precision_id": 1,
       "window_start": "2026-12-17T02:21:00Z",
       "window_end": "2026-12-17T06:21:00Z",
-      "status_id": 8,
-      "status": "To Be Confirmed",
-      "status_abbrev": "TBC",
-      "source_updated_at": "2026-12-10T22:32:10Z",
+      "status_id": 1,
+      "status": "Go for Launch",
+      "status_abbrev": "Go",
+      "source_updated_at": "2026-12-12T05:23:28Z",
       "source_url": "https://ll.thespacedevs.com/2.3.0/launches/05ffd064-8ad7-417e-a36c-905f046c602f/",
       "source_level": "third-party",
-      "slug": "falcon-9-block-5-ussf-xxx-r-8"
+      "slug": "falcon-9-block-5-ussf-491"
     },
     {
       "id": "22e117bf-041c-49d5-9d09-7b180036e143",

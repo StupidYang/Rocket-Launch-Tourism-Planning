@@ -1,6 +1,30 @@
 {
-  "updated_at": "2026-12-12T00:53:20Z",
+  "updated_at": "2026-12-12T09:30:38Z",
   "items": [
+    {
+      "at": "2026-12-12T09:30:38Z",
+      "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
+      "name": "Falcon 9 Block 5 | USSF-491",
+      "type": "changed",
+      "fields": [
+        "name",
+        "status"
+      ],
+      "before": {
+        "name": "Falcon 9 Block 5 | USSF-xxx (\"R-8\")",
+        "status": "To Be Confirmed"
+      },
+      "after": {
+        "name": "Falcon 9 Block 5 | USSF-491",
+        "status": "Go for Launch"
+      },
+      "china": false,
+      "hainan": false,
+      "net": "2026-12-17T02:21:00Z",
+      "precision": "Minute",
+      "country_code": "USA",
+      "site": "Vandenberg SFB, CA, USA"
+    },
     {
       "at": "2026-12-12T00:53:20Z",
       "id": "548df42c-ae26-4cc9-921a-f0042941911a",
@@ -6142,19 +6166,6 @@
       "precision": "Month",
       "country_code": "USA",
       "site": "Vandenberg SFB, CA, USA"
-    },
-    {
-      "at": "2026-10-26T22:38:36Z",
-      "id": "64730687-6dc3-412e-b3e3-1c7d2729c2c6",
-      "name": "Vega-C | CRISTAL-A",
-      "type": "added",
-      "fields": [],
-      "china": false,
-      "hainan": false,
-      "net": "2027-12-31T00:00:00Z",
-      "precision": "Quarter 4",
-      "country_code": "GUF",
-      "site": "Guiana Space Centre, French Guiana"
     }
   ]
 }
