@@ -1,6 +1,78 @@
 {
-  "updated_at": "2026-12-15T01:13:46Z",
+  "updated_at": "2026-12-15T13:53:36Z",
   "items": [
+    {
+      "at": "2026-12-15T13:53:36Z",
+      "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
+      "name": "Vega-C | IRIDE 1",
+      "type": "changed",
+      "fields": [
+        "net",
+        "precision",
+        "status"
+      ],
+      "before": {
+        "net": "2026-12-23T09:44:00Z",
+        "precision": "Minute",
+        "status": "To Be Confirmed"
+      },
+      "after": {
+        "net": "2026-12-23T09:44:25Z",
+        "precision": "Second",
+        "status": "Go for Launch"
+      },
+      "china": false,
+      "hainan": false,
+      "net": "2026-12-23T09:44:25Z",
+      "precision": "Second",
+      "country_code": "GUF",
+      "site": "Guiana Space Centre, French Guiana"
+    },
+    {
+      "at": "2026-12-15T13:53:36Z",
+      "id": "f9a8c9f6-5dc4-4e83-9876-2a51140ec806",
+      "name": "Electron | iQPS Launch 11",
+      "type": "changed",
+      "fields": [
+        "net"
+      ],
+      "before": {
+        "net": "2026-12-31T00:00:00Z"
+      },
+      "after": {
+        "net": "2027-12-31T00:00:00Z"
+      },
+      "china": false,
+      "hainan": false,
+      "net": "2027-12-31T00:00:00Z",
+      "precision": "Year",
+      "country_code": "NZL",
+      "site": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand"
+    },
+    {
+      "at": "2026-12-15T13:53:36Z",
+      "id": "241e01b2-c9ff-4185-ad78-f48d441ff919",
+      "name": "Callisto | Flight 1",
+      "type": "changed",
+      "fields": [
+        "net",
+        "precision"
+      ],
+      "before": {
+        "net": "2027-12-31T00:00:00Z",
+        "precision": "Year"
+      },
+      "after": {
+        "net": "2028-06-30T00:00:00Z",
+        "precision": "Quarter 2"
+      },
+      "china": false,
+      "hainan": false,
+      "net": "2028-06-30T00:00:00Z",
+      "precision": "Quarter 2",
+      "country_code": "GUF",
+      "site": "Guiana Space Centre, French Guiana"
+    },
     {
       "at": "2026-12-15T01:13:46Z",
       "id": "04522dea-1450-48f5-bc9d-2d7f1e637f9b",
@@ -6110,67 +6182,6 @@
       "china": false,
       "hainan": false,
       "net": "2026-10-31T03:48:00Z",
-      "precision": "Minute",
-      "country_code": "USA",
-      "site": "Vandenberg SFB, CA, USA"
-    },
-    {
-      "at": "2026-10-28T22:33:19Z",
-      "id": "426bd2a5-02dd-4fbd-9f4d-2b8439c3a1ff",
-      "name": "Electron | The Sea God Surveys (iQPS Launch 9)",
-      "type": "changed",
-      "fields": [
-        "net",
-        "precision",
-        "status"
-      ],
-      "before": {
-        "net": "2026-11-03T00:00:00Z",
-        "precision": "Day",
-        "status": "To Be Determined"
-      },
-      "after": {
-        "net": "2026-11-02T08:45:00Z",
-        "precision": "Hour",
-        "status": "To Be Confirmed"
-      },
-      "china": false,
-      "hainan": false,
-      "net": "2026-11-02T08:45:00Z",
-      "precision": "Hour",
-      "country_code": "NZL",
-      "site": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand"
-    },
-    {
-      "at": "2026-10-28T22:33:19Z",
-      "id": "f3f201cd-0ff9-4ff7-9aaa-1d22c399c75a",
-      "name": "Kinetica 2 | SpaceSail Polar Group TBD?",
-      "type": "added",
-      "fields": [],
-      "china": true,
-      "hainan": false,
-      "net": "2026-11-03T00:10:00Z",
-      "precision": "Hour",
-      "country_code": "CHN",
-      "site": "Jiuquan Satellite Launch Center, People's Republic of China"
-    },
-    {
-      "at": "2026-10-28T22:33:19Z",
-      "id": "54d471e8-695c-4fa7-a3cf-dbd8b389e8ae",
-      "name": "Falcon 9 Block 5 | USSF-432",
-      "type": "changed",
-      "fields": [
-        "net"
-      ],
-      "before": {
-        "net": "2026-11-02T01:56:00Z"
-      },
-      "after": {
-        "net": "2026-11-03T01:42:00Z"
-      },
-      "china": false,
-      "hainan": false,
-      "net": "2026-11-03T01:42:00Z",
       "precision": "Minute",
       "country_code": "USA",
       "site": "Vandenberg SFB, CA, USA"
