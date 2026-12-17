@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-17T05:48:12Z",
+  "updated_at": "2026-12-17T12:58:38Z",
   "items": [
+    {
+      "at": "2026-12-17T12:58:38Z",
+      "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
+      "name": "Falcon 9 Block 5 | USSF-491",
+      "type": "removed",
+      "fields": [],
+      "china": false,
+      "hainan": false,
+      "net": "2026-12-17T06:19:16Z",
+      "precision": "Second",
+      "country_code": "USA",
+      "site": "Vandenberg SFB, CA, USA"
+    },
     {
       "at": "2026-12-17T05:48:12Z",
       "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
@@ -6146,19 +6159,6 @@
       "china": true,
       "hainan": true,
       "net": "2026-11-05T21:15:00Z",
-      "precision": "Hour",
-      "country_code": "CHN",
-      "site": "Wenchang Space Launch Site, People's Republic of China"
-    },
-    {
-      "at": "2026-10-30T22:17:47Z",
-      "id": "a2975167-7c6f-4403-99e1-b40df17c8140",
-      "name": "Long March 8A | SatNet LEO Group TBD?",
-      "type": "added",
-      "fields": [],
-      "china": true,
-      "hainan": true,
-      "net": "2026-11-20T11:00:00Z",
       "precision": "Hour",
       "country_code": "CHN",
       "site": "Wenchang Space Launch Site, People's Republic of China"
