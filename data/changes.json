@@ -1,6 +1,365 @@
 {
-  "updated_at": "2026-12-18T12:40:44Z",
+  "updated_at": "2026-12-18T21:56:52Z",
   "items": [
+    {
+      "at": "2026-12-18T21:56:52Z",
+      "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
+      "name": "Falcon 9 Block 5 | Starlink Group 15-19",
+      "type": "changed",
+      "fields": [
+        "net"
+      ],
+      "before": {
+        "net": "2026-12-22T20:16:00Z"
+      },
+      "after": {
+        "net": "2026-12-23T20:02:00Z"
+      },
+      "china": false,
+      "hainan": false,
+      "net": "2026-12-23T20:02:00Z",
+      "precision": "Minute",
+      "country_code": "USA",
+      "site": "Vandenberg SFB, CA, USA"
+    },
+    {
+      "at": "2026-12-18T21:56:52Z",
+      "id": "0825dab9-0f0f-4855-818e-3e88038d5799",
+      "name": "Falcon 9 Block 5 | USSF-494",
+      "type": "added",
+      "fields": [],
+      "china": false,
+      "hainan": false,
+      "net": "2026-12-28T01:48:00Z",
+      "precision": "Minute",
+      "country_code": "USA",
+      "site": "Vandenberg SFB, CA, USA"
+    },
+    {
+      "at": "2026-12-18T21:56:52Z",
+      "id": "22e117bf-041c-49d5-9d09-7b180036e143",
+      "name": "Ariane 62 | Metop-SG B1",
+      "type": "changed",
+      "fields": [
+        "net",
+        "precision",
+        "status"
+      ],
+      "before": {
+        "net": "2026-12-19T00:37:05Z",
+        "precision": "Second",
+        "status": "To Be Confirmed"
+      },
+      "after": {
+        "net": "2026-12-31T00:00:00Z",
+        "precision": "Month",
+        "status": "To Be Determined"
+      },
+      "china": false,
+      "hainan": false,
+      "net": "2026-12-31T00:00:00Z",
+      "precision": "Month",
+      "country_code": "GUF",
+      "site": "Guiana Space Centre, French Guiana"
+    },
+    {
+      "at": "2026-12-18T21:56:52Z",
+      "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
+      "name": "Electron | LOXSAT 1",
+      "type": "changed",
+      "fields": [
+        "net",
+        "precision",
+        "status"
+      ],
+      "before": {
+        "net": "2026-12-22T01:45:00Z",
+        "precision": "Minute",
+        "status": "Go for Launch"
+      },
+      "after": {
+        "net": "2026-12-31T00:00:00Z",
+        "precision": "Month",
+        "status": "To Be Determined"
+      },
+      "china": false,
+      "hainan": false,
+      "net": "2026-12-31T00:00:00Z",
+      "precision": "Month",
+      "country_code": "NZL",
+      "site": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand"
+    },
+    {
+      "at": "2026-12-18T21:56:52Z",
+      "id": "56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49",
+      "name": "Falcon 9 Block 5 | NROL-195",
+      "type": "changed",
+      "fields": [
+        "net",
+        "precision",
+        "status"
+      ],
+      "before": {
+        "net": "2027-12-31T00:00:00Z",
+        "precision": "Year",
+        "status": "To Be Determined"
+      },
+      "after": {
+        "net": "2027-01-03T08:50:00Z",
+        "precision": "Minute",
+        "status": "To Be Confirmed"
+      },
+      "china": false,
+      "hainan": false,
+      "net": "2027-01-03T08:50:00Z",
+      "precision": "Minute",
+      "country_code": "USA",
+      "site": "Vandenberg SFB, CA, USA"
+    },
+    {
+      "at": "2026-12-18T21:56:52Z",
+      "id": "e61d353c-db55-4a57-8184-0fab187231e6",
+      "name": "Falcon 9 Block 5 | Globalstar 2-R Mission 2 (x 9)",
+      "type": "changed",
+      "fields": [
+        "net",
+        "precision"
+      ],
+      "before": {
+        "net": "2026-12-31T00:00:00Z",
+        "precision": "Month"
+      },
+      "after": {
+        "net": "2027-03-31T00:00:00Z",
+        "precision": "Quarter 1"
+      },
+      "china": false,
+      "hainan": false,
+      "net": "2027-03-31T00:00:00Z",
+      "precision": "Quarter 1",
+      "country_code": "USA",
+      "site": "Cape Canaveral SFS, FL, USA"
+    },
+    {
+      "at": "2026-12-18T21:56:52Z",
+      "id": "cf2647a7-e99a-4cbe-acab-a206a2f2fc3a",
+      "name": "Vikram-I | NILA III & SCOPE",
+      "type": "changed",
+      "fields": [
+        "net",
+        "precision"
+      ],
+      "before": {
+        "net": "2026-12-31T00:00:00Z",
+        "precision": "Year"
+      },
+      "after": {
+        "net": "2027-03-31T00:00:00Z",
+        "precision": "Quarter 1"
+      },
+      "china": false,
+      "hainan": false,
+      "net": "2027-03-31T00:00:00Z",
+      "precision": "Quarter 1",
+      "country_code": "IND",
+      "site": "Satish Dhawan Space Centre, India"
+    },
+    {
+      "at": "2026-12-18T21:56:52Z",
+      "id": "2d0472b9-463d-49c8-afb1-7925e49a3368",
+      "name": "Falcon 9 Block 5 | SDA Tranche 1 Tracking Layer A",
+      "type": "changed",
+      "fields": [
+        "net",
+        "precision"
+      ],
+      "before": {
+        "net": "2026-12-31T00:00:00Z",
+        "precision": "Quarter 4"
+      },
+      "after": {
+        "net": "2027-06-30T00:00:00Z",
+        "precision": "Year Half 1"
+      },
+      "china": false,
+      "hainan": false,
+      "net": "2027-06-30T00:00:00Z",
+      "precision": "Year Half 1",
+      "country_code": "USA",
+      "site": "Vandenberg SFB, CA, USA"
+    },
+    {
+      "at": "2026-12-18T21:56:52Z",
+      "id": "dca8749f-1552-485a-8061-f1ad79055b8d",
+      "name": "Falcon 9 Block 5 | SDA Tranche 1 Tracking Layer C",
+      "type": "changed",
+      "fields": [
+        "net",
+        "precision"
+      ],
+      "before": {
+        "net": "2026-12-31T00:00:00Z",
+        "precision": "Quarter 4"
+      },
+      "after": {
+        "net": "2027-06-30T00:00:00Z",
+        "precision": "Year Half 1"
+      },
+      "china": false,
+      "hainan": false,
+      "net": "2027-06-30T00:00:00Z",
+      "precision": "Year Half 1",
+      "country_code": "USA",
+      "site": "Vandenberg SFB, CA, USA"
+    },
+    {
+      "at": "2026-12-18T21:56:52Z",
+      "id": "a9ee8337-127d-4f17-9e3a-a07999f80099",
+      "name": "Falcon 9 Block 5 | SDA Tranche 1 Tracking Layer D",
+      "type": "changed",
+      "fields": [
+        "net",
+        "precision"
+      ],
+      "before": {
+        "net": "2026-12-31T00:00:00Z",
+        "precision": "Quarter 4"
+      },
+      "after": {
+        "net": "2027-06-30T00:00:00Z",
+        "precision": "Year Half 1"
+      },
+      "china": false,
+      "hainan": false,
+      "net": "2027-06-30T00:00:00Z",
+      "precision": "Year Half 1",
+      "country_code": "USA",
+      "site": "Vandenberg SFB, CA, USA"
+    },
+    {
+      "at": "2026-12-18T21:56:52Z",
+      "id": "4541ce85-0e38-42ac-a9a0-20474bb5f2cd",
+      "name": "Falcon 9 Block 5 | SDA Tranche 1 Transport Layer D",
+      "type": "changed",
+      "fields": [
+        "net",
+        "precision"
+      ],
+      "before": {
+        "net": "2026-12-31T00:00:00Z",
+        "precision": "Quarter 4"
+      },
+      "after": {
+        "net": "2027-06-30T00:00:00Z",
+        "precision": "Year Half 1"
+      },
+      "china": false,
+      "hainan": false,
+      "net": "2027-06-30T00:00:00Z",
+      "precision": "Year Half 1",
+      "country_code": "USA",
+      "site": "Vandenberg SFB, CA, USA"
+    },
+    {
+      "at": "2026-12-18T21:56:52Z",
+      "id": "c5783e2b-d458-4b99-9936-4043c236190b",
+      "name": "Falcon 9 Block 5 | SDA Tranche 1 Transport Layer F",
+      "type": "changed",
+      "fields": [
+        "net",
+        "precision"
+      ],
+      "before": {
+        "net": "2026-12-31T00:00:00Z",
+        "precision": "Quarter 4"
+      },
+      "after": {
+        "net": "2027-06-30T00:00:00Z",
+        "precision": "Year Half 1"
+      },
+      "china": false,
+      "hainan": false,
+      "net": "2027-06-30T00:00:00Z",
+      "precision": "Year Half 1",
+      "country_code": "USA",
+      "site": "Vandenberg SFB, CA, USA"
+    },
+    {
+      "at": "2026-12-18T21:56:52Z",
+      "id": "4c78e865-8f03-4f47-a081-b507da270d19",
+      "name": "Falcon 9 Block 5 | USSF-31",
+      "type": "changed",
+      "fields": [
+        "net"
+      ],
+      "before": {
+        "net": "2026-12-31T00:00:00Z"
+      },
+      "after": {
+        "net": "2027-12-31T00:00:00Z"
+      },
+      "china": false,
+      "hainan": false,
+      "net": "2027-12-31T00:00:00Z",
+      "precision": "Year",
+      "country_code": "USA",
+      "site": "Cape Canaveral SFS, FL, USA"
+    },
+    {
+      "at": "2026-12-18T21:56:52Z",
+      "id": "0196fba7-dd6c-4ba0-bf71-e1460930ffde",
+      "name": "HASTE | Leidos-4",
+      "type": "changed",
+      "fields": [
+        "net"
+      ],
+      "before": {
+        "net": "2026-12-31T00:00:00Z"
+      },
+      "after": {
+        "net": "2027-12-31T00:00:00Z"
+      },
+      "china": false,
+      "hainan": false,
+      "net": "2027-12-31T00:00:00Z",
+      "precision": "Year",
+      "country_code": "USA",
+      "site": "Wallops Flight Facility, Virginia, USA"
+    },
+    {
+      "at": "2026-12-18T21:56:52Z",
+      "id": "71489c66-8ecd-4610-9847-3620a543fd75",
+      "name": "HASTE | Leidos-5",
+      "type": "changed",
+      "fields": [
+        "net"
+      ],
+      "before": {
+        "net": "2026-12-31T00:00:00Z"
+      },
+      "after": {
+        "net": "2027-12-31T00:00:00Z"
+      },
+      "china": false,
+      "hainan": false,
+      "net": "2027-12-31T00:00:00Z",
+      "precision": "Year",
+      "country_code": "USA",
+      "site": "Wallops Flight Facility, Virginia, USA"
+    },
+    {
+      "at": "2026-12-18T21:56:52Z",
+      "id": "71b49ac5-941f-4804-9943-e9346877914a",
+      "name": "Long March 6A | Unknown Payload",
+      "type": "removed",
+      "fields": [],
+      "china": true,
+      "hainan": false,
+      "net": "2026-12-18T17:10:00Z",
+      "precision": "Hour",
+      "country_code": "CHN",
+      "site": "Taiyuan Satellite Launch Center, People's Republic of China"
+    },
     {
       "at": "2026-12-18T05:17:25Z",
       "id": "22e117bf-041c-49d5-9d09-7b180036e143",
@@ -5800,351 +6159,6 @@
       "precision": "Quarter 4",
       "country_code": "NZL",
       "site": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand"
-    },
-    {
-      "at": "2026-11-06T00:16:40Z",
-      "id": "280fba47-8e6e-4a4f-8bdd-b9687d99a9c5",
-      "name": "Electron | BlackSky Gen-3 8",
-      "type": "changed",
-      "fields": [
-        "net"
-      ],
-      "before": {
-        "net": "2026-12-31T00:00:00Z"
-      },
-      "after": {
-        "net": "2027-12-31T00:00:00Z"
-      },
-      "china": false,
-      "hainan": false,
-      "net": "2027-12-31T00:00:00Z",
-      "precision": "Year",
-      "country_code": "NZL",
-      "site": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand"
-    },
-    {
-      "at": "2026-11-06T00:16:40Z",
-      "id": "54e907ad-f988-488b-ab35-cd86f63edf8d",
-      "name": "Electron | BlackSky Gen-3 9",
-      "type": "changed",
-      "fields": [
-        "net"
-      ],
-      "before": {
-        "net": "2026-12-31T00:00:00Z"
-      },
-      "after": {
-        "net": "2027-12-31T00:00:00Z"
-      },
-      "china": false,
-      "hainan": false,
-      "net": "2027-12-31T00:00:00Z",
-      "precision": "Year",
-      "country_code": "NZL",
-      "site": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand"
-    },
-    {
-      "at": "2026-11-06T00:16:40Z",
-      "id": "01ca3653-126a-4c01-94fb-a9467b39cdac",
-      "name": "Falcon 9 Block 5 | Inmarsat-7 F1 (GX-7)",
-      "type": "changed",
-      "fields": [
-        "net",
-        "precision",
-        "pad"
-      ],
-      "before": {
-        "net": "2026-12-31T00:00:00Z",
-        "precision": "Quarter 4",
-        "pad": "Unknown Pad"
-      },
-      "after": {
-        "net": "2027-12-31T00:00:00Z",
-        "precision": "Year",
-        "pad": "Space Launch Complex 40"
-      },
-      "china": false,
-      "hainan": false,
-      "net": "2027-12-31T00:00:00Z",
-      "precision": "Year",
-      "country_code": "USA",
-      "site": "Cape Canaveral SFS, FL, USA"
-    },
-    {
-      "at": "2026-11-05T19:55:26Z",
-      "id": "8bf5f61e-a7e1-41e6-aede-7b87e4beebab",
-      "name": "Falcon 9 Block 5 | CHORUS",
-      "type": "changed",
-      "fields": [
-        "precision"
-      ],
-      "before": {
-        "precision": "Quarter 4"
-      },
-      "after": {
-        "precision": "Month"
-      },
-      "china": false,
-      "hainan": false,
-      "net": "2026-12-31T00:00:00Z",
-      "precision": "Month",
-      "country_code": "USA",
-      "site": "Cape Canaveral SFS, FL, USA"
-    },
-    {
-      "at": "2026-11-05T19:55:26Z",
-      "id": "e61d353c-db55-4a57-8184-0fab187231e6",
-      "name": "Falcon 9 Block 5 | Globalstar 2-R Mission 2 (x 9)",
-      "type": "changed",
-      "fields": [
-        "precision"
-      ],
-      "before": {
-        "precision": "Year Half 2"
-      },
-      "after": {
-        "precision": "Month"
-      },
-      "china": false,
-      "hainan": false,
-      "net": "2026-12-31T00:00:00Z",
-      "precision": "Month",
-      "country_code": "USA",
-      "site": "Cape Canaveral SFS, FL, USA"
-    },
-    {
-      "at": "2026-11-05T19:55:26Z",
-      "id": "a5e81552-ecdd-4d89-b6bd-b594e22ca891",
-      "name": "New Glenn | Blue Ring-1",
-      "type": "changed",
-      "fields": [
-        "net"
-      ],
-      "before": {
-        "net": "2026-12-31T00:00:00Z"
-      },
-      "after": {
-        "net": "2027-01-31T00:00:00Z"
-      },
-      "china": false,
-      "hainan": false,
-      "net": "2027-01-31T00:00:00Z",
-      "precision": "Month",
-      "country_code": "USA",
-      "site": "Cape Canaveral SFS, FL, USA"
-    },
-    {
-      "at": "2026-11-05T19:55:26Z",
-      "id": "711de6bc-f755-475b-a12f-ec5240da3a11",
-      "name": "Long March 2C | Unknown Payload",
-      "type": "removed",
-      "fields": [],
-      "china": true,
-      "hainan": false,
-      "net": "2026-11-05T16:00:00Z",
-      "precision": "Hour",
-      "country_code": "CHN",
-      "site": "Xichang Satellite Launch Center, People's Republic of China"
-    },
-    {
-      "at": "2026-11-05T06:42:35Z",
-      "id": "9e27a1ed-e81a-4918-b32b-0380cf3a9f8f",
-      "name": "Mir | Demo Flight",
-      "type": "changed",
-      "fields": [
-        "net",
-        "precision",
-        "status"
-      ],
-      "before": {
-        "net": "2026-11-30T00:00:00Z",
-        "precision": "Month",
-        "status": "To Be Determined"
-      },
-      "after": {
-        "net": "2026-11-10T06:00:00Z",
-        "precision": "Hour",
-        "status": "Go for Launch"
-      },
-      "china": false,
-      "hainan": false,
-      "net": "2026-11-10T06:00:00Z",
-      "precision": "Hour",
-      "country_code": "KOR",
-      "site": "Sea Launch"
-    },
-    {
-      "at": "2026-11-05T06:42:35Z",
-      "id": "d66590ab-b273-47ff-b85a-608b62851b4b",
-      "name": "Long March 2D | Unknown Payload",
-      "type": "added",
-      "fields": [],
-      "china": true,
-      "hainan": false,
-      "net": "2026-11-11T11:40:00Z",
-      "precision": "Hour",
-      "country_code": "CHN",
-      "site": "Jiuquan Satellite Launch Center, People's Republic of China"
-    },
-    {
-      "at": "2026-11-04T00:12:48Z",
-      "id": "76617033-4dc0-4448-b50c-e5b0d5a18539",
-      "name": "Falcon 9 Block 5 | USSF-317",
-      "type": "changed",
-      "fields": [
-        "name",
-        "status"
-      ],
-      "before": {
-        "name": "Falcon 9 Block 5 | USSF-xxx (\"R-6\")",
-        "status": "To Be Confirmed"
-      },
-      "after": {
-        "name": "Falcon 9 Block 5 | USSF-317",
-        "status": "Go for Launch"
-      },
-      "china": false,
-      "hainan": false,
-      "net": "2026-11-13T04:23:00Z",
-      "precision": "Minute",
-      "country_code": "USA",
-      "site": "Vandenberg SFB, CA, USA"
-    },
-    {
-      "at": "2026-11-03T23:20:46Z",
-      "id": "a2423132-f965-423f-8b03-6891b775dc54",
-      "name": "Long March 12 | SatNet LEO Group TBD?",
-      "type": "changed",
-      "fields": [
-        "net"
-      ],
-      "before": {
-        "net": "2026-11-05T21:15:00Z"
-      },
-      "after": {
-        "net": "2026-11-08T20:25:00Z"
-      },
-      "china": true,
-      "hainan": true,
-      "net": "2026-11-08T20:25:00Z",
-      "precision": "Hour",
-      "country_code": "CHN",
-      "site": "Wenchang Space Launch Site, People's Republic of China"
-    },
-    {
-      "at": "2026-11-03T23:20:46Z",
-      "id": "6aa7b90b-e5ed-45d8-a52e-04fbf399d178",
-      "name": "Falcon 9 Block 5 | USSF-627",
-      "type": "changed",
-      "fields": [
-        "name",
-        "net",
-        "status"
-      ],
-      "before": {
-        "name": "Falcon 9 Block 5 | USSF-xxx (\"R-5\")",
-        "net": "2026-11-09T03:17:00Z",
-        "status": "To Be Confirmed"
-      },
-      "after": {
-        "name": "Falcon 9 Block 5 | USSF-627",
-        "net": "2026-11-10T03:03:00Z",
-        "status": "Go for Launch"
-      },
-      "china": false,
-      "hainan": false,
-      "net": "2026-11-10T03:03:00Z",
-      "precision": "Minute",
-      "country_code": "USA",
-      "site": "Vandenberg SFB, CA, USA"
-    },
-    {
-      "at": "2026-11-03T23:20:46Z",
-      "id": "76617033-4dc0-4448-b50c-e5b0d5a18539",
-      "name": "Falcon 9 Block 5 | USSF-xxx (\"R-6\")",
-      "type": "added",
-      "fields": [],
-      "china": false,
-      "hainan": false,
-      "net": "2026-11-13T04:23:00Z",
-      "precision": "Minute",
-      "country_code": "USA",
-      "site": "Vandenberg SFB, CA, USA"
-    },
-    {
-      "at": "2026-11-03T23:20:46Z",
-      "id": "ef9850ad-1096-425b-9d27-f7bbd186e61a",
-      "name": "Vulcan VC6L | Amazon Leo (LV-01)",
-      "type": "changed",
-      "fields": [
-        "net",
-        "precision",
-        "status"
-      ],
-      "before": {
-        "net": "2026-11-13T00:00:00Z",
-        "precision": "Day",
-        "status": "To Be Determined"
-      },
-      "after": {
-        "net": "2026-11-13T17:54:00Z",
-        "precision": "Minute",
-        "status": "Go for Launch"
-      },
-      "china": false,
-      "hainan": false,
-      "net": "2026-11-13T17:54:00Z",
-      "precision": "Minute",
-      "country_code": "USA",
-      "site": "Cape Canaveral SFS, FL, USA"
-    },
-    {
-      "at": "2026-11-03T23:20:46Z",
-      "id": "9e27a1ed-e81a-4918-b32b-0380cf3a9f8f",
-      "name": "Mir | Demo Flight",
-      "type": "changed",
-      "fields": [
-        "net",
-        "precision",
-        "status"
-      ],
-      "before": {
-        "net": "2026-11-04T05:00:00Z",
-        "precision": "Hour",
-        "status": "To Be Confirmed"
-      },
-      "after": {
-        "net": "2026-11-30T00:00:00Z",
-        "precision": "Month",
-        "status": "To Be Determined"
-      },
-      "china": false,
-      "hainan": false,
-      "net": "2026-11-30T00:00:00Z",
-      "precision": "Month",
-      "country_code": "KOR",
-      "site": "Sea Launch"
-    },
-    {
-      "at": "2026-11-03T00:35:40Z",
-      "id": "54d471e8-695c-4fa7-a3cf-dbd8b389e8ae",
-      "name": "Falcon 9 Block 5 | USSF-432",
-      "type": "changed",
-      "fields": [
-        "net"
-      ],
-      "before": {
-        "net": "2026-11-04T01:28:00Z"
-      },
-      "after": {
-        "net": "2026-11-07T00:46:00Z"
-      },
-      "china": false,
-      "hainan": false,
-      "net": "2026-11-07T00:46:00Z",
-      "precision": "Minute",
-      "country_code": "USA",
-      "site": "Vandenberg SFB, CA, USA"
     }
   ]
 }
