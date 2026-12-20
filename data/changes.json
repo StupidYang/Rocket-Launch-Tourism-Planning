@@ -1,6 +1,78 @@
 {
-  "updated_at": "2026-12-20T12:09:27Z",
+  "updated_at": "2026-12-20T17:18:35Z",
   "items": [
+    {
+      "at": "2026-12-20T17:18:35Z",
+      "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
+      "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
+      "type": "changed",
+      "fields": [
+        "net",
+        "precision"
+      ],
+      "before": {
+        "net": "2026-12-20T21:00:00Z",
+        "precision": "Minute"
+      },
+      "after": {
+        "net": "2026-12-20T21:01:29Z",
+        "precision": "Second"
+      },
+      "china": false,
+      "hainan": false,
+      "net": "2026-12-20T21:01:29Z",
+      "precision": "Second",
+      "country_code": "USA",
+      "site": "SpaceX Starbase, TX, USA"
+    },
+    {
+      "at": "2026-12-20T17:18:35Z",
+      "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
+      "name": "Falcon 9 Block 5 | Starlink Group 15-21",
+      "type": "changed",
+      "fields": [
+        "net",
+        "precision"
+      ],
+      "before": {
+        "net": "2026-12-20T20:59:29Z",
+        "precision": "Second"
+      },
+      "after": {
+        "net": "2026-12-23T20:02:00Z",
+        "precision": "Minute"
+      },
+      "china": false,
+      "hainan": false,
+      "net": "2026-12-23T20:02:00Z",
+      "precision": "Minute",
+      "country_code": "USA",
+      "site": "Vandenberg SFB, CA, USA"
+    },
+    {
+      "at": "2026-12-20T17:18:35Z",
+      "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
+      "name": "Falcon 9 Block 5 | Starlink Group 15-19",
+      "type": "changed",
+      "fields": [
+        "net",
+        "precision"
+      ],
+      "before": {
+        "net": "2026-12-23T20:02:00Z",
+        "precision": "Minute"
+      },
+      "after": {
+        "net": "2026-12-30T00:00:00Z",
+        "precision": "Day"
+      },
+      "china": false,
+      "hainan": false,
+      "net": "2026-12-30T00:00:00Z",
+      "precision": "Day",
+      "country_code": "USA",
+      "site": "Vandenberg SFB, CA, USA"
+    },
     {
       "at": "2026-12-20T04:55:51Z",
       "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
@@ -6118,61 +6190,6 @@
       "precision": "Quarter 2",
       "country_code": "USA",
       "site": "Cape Canaveral SFS, FL, USA"
-    },
-    {
-      "at": "2026-11-09T22:19:01Z",
-      "id": "91b13c6c-4525-496d-997b-3521bb6a4cd8",
-      "name": "RFA One | Maiden Flight",
-      "type": "changed",
-      "fields": [
-        "net"
-      ],
-      "before": {
-        "net": "2026-12-31T00:00:00Z"
-      },
-      "after": {
-        "net": "2027-12-31T00:00:00Z"
-      },
-      "china": false,
-      "hainan": false,
-      "net": "2027-12-31T00:00:00Z",
-      "precision": "Year",
-      "country_code": "GBR",
-      "site": "SaxaVord Spaceport"
-    },
-    {
-      "at": "2026-11-09T06:22:02Z",
-      "id": "cb0c27fd-496c-4f74-aa04-9c0e5af33e3c",
-      "name": "Epsilon S | JV-LOTUSat-1",
-      "type": "changed",
-      "fields": [
-        "net"
-      ],
-      "before": {
-        "net": "2026-12-31T00:00:00Z"
-      },
-      "after": {
-        "net": "2027-12-31T00:00:00Z"
-      },
-      "china": false,
-      "hainan": false,
-      "net": "2027-12-31T00:00:00Z",
-      "precision": "Year",
-      "country_code": "JPN",
-      "site": "Uchinoura Space Center, Japan"
-    },
-    {
-      "at": "2026-11-09T00:56:04Z",
-      "id": "a2423132-f965-423f-8b03-6891b775dc54",
-      "name": "Long March 12 | SatNet LEO Group TBD?",
-      "type": "removed",
-      "fields": [],
-      "china": true,
-      "hainan": true,
-      "net": "2026-11-08T20:25:00Z",
-      "precision": "Hour",
-      "country_code": "CHN",
-      "site": "Wenchang Space Launch Site, People's Republic of China"
     }
   ]
 }
