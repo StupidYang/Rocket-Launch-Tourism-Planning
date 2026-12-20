@@ -1,6 +1,78 @@
 {
-  "updated_at": "2026-12-19T21:14:42Z",
+  "updated_at": "2026-12-20T00:48:05Z",
   "items": [
+    {
+      "at": "2026-12-20T00:48:05Z",
+      "id": "22e117bf-041c-49d5-9d09-7b180036e143",
+      "name": "Ariane 62 | Metop-SG B1",
+      "type": "changed",
+      "fields": [
+        "net"
+      ],
+      "before": {
+        "net": "2026-12-20T00:36:00Z"
+      },
+      "after": {
+        "net": "2026-12-22T00:36:00Z"
+      },
+      "china": false,
+      "hainan": false,
+      "net": "2026-12-22T00:36:00Z",
+      "precision": "Minute",
+      "country_code": "GUF",
+      "site": "Guiana Space Centre, French Guiana"
+    },
+    {
+      "at": "2026-12-20T00:48:05Z",
+      "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
+      "name": "Electron | LOX'd & Loaded (LOXSAT 1)",
+      "type": "changed",
+      "fields": [
+        "name",
+        "net",
+        "precision",
+        "status"
+      ],
+      "before": {
+        "name": "Electron | LOXSAT 1",
+        "net": "2026-12-31T00:00:00Z",
+        "precision": "Month",
+        "status": "To Be Determined"
+      },
+      "after": {
+        "name": "Electron | LOX'd & Loaded (LOXSAT 1)",
+        "net": "2026-12-22T01:45:00Z",
+        "precision": "Minute",
+        "status": "Go for Launch"
+      },
+      "china": false,
+      "hainan": false,
+      "net": "2026-12-22T01:45:00Z",
+      "precision": "Minute",
+      "country_code": "NZL",
+      "site": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand"
+    },
+    {
+      "at": "2026-12-20T00:48:05Z",
+      "id": "9e27a1ed-e81a-4918-b32b-0380cf3a9f8f",
+      "name": "Mir | Demo Flight",
+      "type": "changed",
+      "fields": [
+        "net"
+      ],
+      "before": {
+        "net": "2026-12-31T00:00:00Z"
+      },
+      "after": {
+        "net": "2027-12-31T00:00:00Z"
+      },
+      "china": false,
+      "hainan": false,
+      "net": "2027-12-31T00:00:00Z",
+      "precision": "Year",
+      "country_code": "KOR",
+      "site": "Sea Launch"
+    },
     {
       "at": "2026-12-19T21:14:42Z",
       "id": "517a5db1-26e7-499c-9b1b-67a81d88e7bd",
@@ -6107,56 +6179,6 @@
       "precision": "Minute",
       "country_code": "USA",
       "site": "SpaceX Starbase, TX, USA"
-    },
-    {
-      "at": "2026-11-07T05:55:41Z",
-      "id": "54d471e8-695c-4fa7-a3cf-dbd8b389e8ae",
-      "name": "Falcon 9 Block 5 | USSF-432",
-      "type": "removed",
-      "fields": [],
-      "china": false,
-      "hainan": false,
-      "net": "2026-11-07T00:48:42Z",
-      "precision": "Second",
-      "country_code": "USA",
-      "site": "Vandenberg SFB, CA, USA"
-    },
-    {
-      "at": "2026-11-07T00:10:22Z",
-      "id": "e91d1da2-819b-4523-95bf-39ac7daa871d",
-      "name": "Ceres-2 | Unknown Payload",
-      "type": "removed",
-      "fields": [],
-      "china": true,
-      "hainan": false,
-      "net": "2026-11-06T23:35:00Z",
-      "precision": "Hour",
-      "country_code": "CHN",
-      "site": "Jiuquan Satellite Launch Center, People's Republic of China"
-    },
-    {
-      "at": "2026-11-06T19:23:04Z",
-      "id": "54d471e8-695c-4fa7-a3cf-dbd8b389e8ae",
-      "name": "Falcon 9 Block 5 | USSF-432",
-      "type": "changed",
-      "fields": [
-        "net",
-        "precision"
-      ],
-      "before": {
-        "net": "2026-11-07T00:46:00Z",
-        "precision": "Minute"
-      },
-      "after": {
-        "net": "2026-11-07T00:48:42Z",
-        "precision": "Second"
-      },
-      "china": false,
-      "hainan": false,
-      "net": "2026-11-07T00:48:42Z",
-      "precision": "Second",
-      "country_code": "USA",
-      "site": "Vandenberg SFB, CA, USA"
     }
   ]
 }
