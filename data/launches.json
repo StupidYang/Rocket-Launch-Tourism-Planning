@@ -2,7 +2,7 @@
   "schema_version": 1,
   "source": "The Space Devs / Launch Library 2",
   "source_url": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/?limit=100&mode=normal&hide_recent_previous=true",
-  "fetched_at": "2026-12-20T04:55:51Z",
+  "fetched_at": "2026-12-20T12:09:27Z",
   "source_count": 473,
   "fetched_count": 473,
   "pages": 5,
@@ -31,7 +31,7 @@
       "status_id": 1,
       "status": "Go for Launch",
       "status_abbrev": "Go",
-      "source_updated_at": "2026-12-20T02:21:35Z",
+      "source_updated_at": "2026-12-20T08:22:21Z",
       "source_url": "https://ll.thespacedevs.com/2.3.0/launches/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/",
       "source_level": "third-party",
       "slug": "falcon-9-block-5-starlink-group-15-21"
@@ -58,7 +58,7 @@
       "status_id": 1,
       "status": "Go for Launch",
       "status_abbrev": "Go",
-      "source_updated_at": "2026-12-20T01:02:13Z",
+      "source_updated_at": "2026-12-20T08:09:14Z",
       "source_url": "https://ll.thespacedevs.com/2.3.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/",
       "source_level": "third-party",
       "slug": "starship-starlink-group-31-3-starship-flight-16"
