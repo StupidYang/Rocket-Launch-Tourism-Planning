@@ -1,6 +1,30 @@
 {
-  "updated_at": "2026-12-20T00:48:05Z",
+  "updated_at": "2026-12-20T04:55:51Z",
   "items": [
+    {
+      "at": "2026-12-20T04:55:51Z",
+      "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
+      "name": "Falcon 9 Block 5 | Starlink Group 15-21",
+      "type": "changed",
+      "fields": [
+        "net",
+        "precision"
+      ],
+      "before": {
+        "net": "2026-12-20T20:45:00Z",
+        "precision": "Minute"
+      },
+      "after": {
+        "net": "2026-12-20T20:59:29Z",
+        "precision": "Second"
+      },
+      "china": false,
+      "hainan": false,
+      "net": "2026-12-20T20:59:29Z",
+      "precision": "Second",
+      "country_code": "USA",
+      "site": "Vandenberg SFB, CA, USA"
+    },
     {
       "at": "2026-12-20T00:48:05Z",
       "id": "22e117bf-041c-49d5-9d09-7b180036e143",
@@ -6149,36 +6173,6 @@
       "precision": "Hour",
       "country_code": "CHN",
       "site": "Wenchang Space Launch Site, People's Republic of China"
-    },
-    {
-      "at": "2026-11-07T21:48:12Z",
-      "id": "0f867f0c-5422-4d44-93b8-d7faaae7019b",
-      "name": "Starship | Starlink Group 31-2 (Starship Flight 15)",
-      "type": "changed",
-      "fields": [
-        "name",
-        "net",
-        "precision",
-        "status"
-      ],
-      "before": {
-        "name": "Starship | Flight 15",
-        "net": "2026-11-13T00:00:00Z",
-        "precision": "Day",
-        "status": "To Be Determined"
-      },
-      "after": {
-        "name": "Starship | Starlink Group 31-2 (Starship Flight 15)",
-        "net": "2026-11-13T22:45:00Z",
-        "precision": "Minute",
-        "status": "To Be Confirmed"
-      },
-      "china": false,
-      "hainan": false,
-      "net": "2026-11-13T22:45:00Z",
-      "precision": "Minute",
-      "country_code": "USA",
-      "site": "SpaceX Starbase, TX, USA"
     }
   ]
 }
