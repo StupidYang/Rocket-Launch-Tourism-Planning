@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-20T21:34:27Z",
+  "updated_at": "2026-12-21T05:35:12Z",
   "items": [
+    {
+      "at": "2026-12-21T05:35:12Z",
+      "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
+      "name": "Electron | LOX'd & Loaded (LOXSAT 1)",
+      "type": "changed",
+      "fields": [
+        "net"
+      ],
+      "before": {
+        "net": "2026-12-22T01:45:00Z"
+      },
+      "after": {
+        "net": "2026-12-23T01:45:00Z"
+      },
+      "china": false,
+      "hainan": false,
+      "net": "2026-12-23T01:45:00Z",
+      "precision": "Minute",
+      "country_code": "NZL",
+      "site": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand"
+    },
+    {
+      "at": "2026-12-21T05:35:12Z",
+      "id": "b6d8c3ba-e676-4366-b3fe-5769486a91ce",
+      "name": "Long March 8A | SatNet LEO Group TBD?",
+      "type": "removed",
+      "fields": [],
+      "china": true,
+      "hainan": true,
+      "net": "2026-12-21T00:40:00Z",
+      "precision": "Hour",
+      "country_code": "CHN",
+      "site": "Wenchang Space Launch Site, People's Republic of China"
+    },
     {
       "at": "2026-12-20T21:34:27Z",
       "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
@@ -6156,43 +6190,6 @@
       "precision": "Minute",
       "country_code": "USA",
       "site": "Vandenberg SFB, CA, USA"
-    },
-    {
-      "at": "2026-11-09T22:19:01Z",
-      "id": "460d9db7-eaf6-4cd9-b095-cff433534c09",
-      "name": "Falcon 9 Block 5 | USSF-266",
-      "type": "added",
-      "fields": [],
-      "china": false,
-      "hainan": false,
-      "net": "2026-11-17T16:58:00Z",
-      "precision": "Minute",
-      "country_code": "USA",
-      "site": "Vandenberg SFB, CA, USA"
-    },
-    {
-      "at": "2026-11-09T22:19:01Z",
-      "id": "d3bd7fb2-fac6-49fc-ae52-cee07d2fde67",
-      "name": "Falcon Heavy | Griffin Mission One",
-      "type": "changed",
-      "fields": [
-        "net",
-        "precision"
-      ],
-      "before": {
-        "net": "2027-01-31T00:00:00Z",
-        "precision": "Month"
-      },
-      "after": {
-        "net": "2027-01-06T00:00:00Z",
-        "precision": "Day"
-      },
-      "china": false,
-      "hainan": false,
-      "net": "2027-01-06T00:00:00Z",
-      "precision": "Day",
-      "country_code": "USA",
-      "site": "Kennedy Space Center, FL, USA"
     }
   ]
 }
