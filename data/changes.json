@@ -1,6 +1,30 @@
 {
-  "updated_at": "2026-12-21T10:00:41Z",
+  "updated_at": "2026-12-21T15:11:16Z",
   "items": [
+    {
+      "at": "2026-12-21T15:11:16Z",
+      "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
+      "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
+      "type": "changed",
+      "fields": [
+        "net",
+        "precision"
+      ],
+      "before": {
+        "net": "2026-12-21T21:00:00Z",
+        "precision": "Minute"
+      },
+      "after": {
+        "net": "2026-12-21T21:01:35Z",
+        "precision": "Second"
+      },
+      "china": false,
+      "hainan": false,
+      "net": "2026-12-21T21:01:35Z",
+      "precision": "Second",
+      "country_code": "USA",
+      "site": "SpaceX Starbase, TX, USA"
+    },
     {
       "at": "2026-12-21T05:35:12Z",
       "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
@@ -6169,27 +6193,6 @@
       "precision": "Hour",
       "country_code": "CHN",
       "site": "Jiuquan Satellite Launch Center, People's Republic of China"
-    },
-    {
-      "at": "2026-11-09T22:19:01Z",
-      "id": "76617033-4dc0-4448-b50c-e5b0d5a18539",
-      "name": "Falcon 9 Block 5 | USSF-317",
-      "type": "changed",
-      "fields": [
-        "net"
-      ],
-      "before": {
-        "net": "2026-11-13T04:23:00Z"
-      },
-      "after": {
-        "net": "2026-11-14T04:09:00Z"
-      },
-      "china": false,
-      "hainan": false,
-      "net": "2026-11-14T04:09:00Z",
-      "precision": "Minute",
-      "country_code": "USA",
-      "site": "Vandenberg SFB, CA, USA"
     }
   ]
 }
