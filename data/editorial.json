@@ -961,6 +961,45 @@
           "published_at": "2026-12-02"
         }
       ]
+    },
+    {
+      "id": "satnet-32-wenchang-20261221",
+      "ll2_id": "b6d8c3ba-e676-4366-b3fe-5769486a91ce",
+      "name": "文昌 · 卫星互联网低轨32组",
+      "confirmed": true,
+      "country_code": "CHN",
+      "occurred_at": "2026-12-21T00:46:00Z",
+      "checked_at": "2026-12-22T00:15:00Z",
+      "result_text": "航天科技集团及新华社确认，该批卫星在海南商业航天发射场发射后进入预定轨道。实际结果替代第三方待定预报；当日交通安排见观礼手册历史，不适用于后续场次。",
+      "sources": [
+        {
+          "title": "中国航天科技集团：低轨32组卫星发射成功",
+          "url": "https://www.spacechina.com/n25/n2014789/n2888836/c4786888/content.html",
+          "published_at": "2026-12-21"
+        },
+        {
+          "title": "新华社：低轨32组卫星进入预定轨道",
+          "url": "https://www.news.cn/politics/20261221/2621e63c3dbd46358cfc92dfe5309ac2/c.html",
+          "published_at": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "centispace-07-jiuquan-20261222",
+      "ll2_id": null,
+      "name": "酒泉 · 微厘空间低轨卫星系统07组01星、02星",
+      "confirmed": true,
+      "country_code": "CHN",
+      "occurred_at": "2026-12-21T18:37:00Z",
+      "checked_at": "2026-12-22T00:15:00Z",
+      "result_text": "新华社确认两颗商业导航增强卫星在酒泉发射并入轨。仅作历史记录；旧预报型号与官报不同，本条不绑定仍待直接核实的第三方记录，也不说明公众观礼开放。",
+      "sources": [
+        {
+          "title": "新华社：微厘空间低轨卫星系统07组01星、02星入轨",
+          "url": "https://www.news.cn/tech/20261222/34d9899c207447aaa32c6b02d7b6f26d/c.html",
+          "published_at": "2026-12-22"
+        }
+      ]
     }
   ],
   "near_annotations": [
