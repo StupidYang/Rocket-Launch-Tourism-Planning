@@ -1,6 +1,84 @@
 {
-  "updated_at": "2026-12-22T13:56:53Z",
+  "updated_at": "2026-12-22T23:03:03Z",
   "items": [
+    {
+      "at": "2026-12-22T23:03:03Z",
+      "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
+      "name": "Electron | LOX'd & Loaded (LOXSAT 1)",
+      "type": "changed",
+      "fields": [
+        "net",
+        "pad"
+      ],
+      "before": {
+        "net": "2026-12-23T01:45:00Z",
+        "pad": "Unknown Pad"
+      },
+      "after": {
+        "net": "2026-12-23T04:45:00Z",
+        "pad": "Rocket Lab Launch Complex 1B"
+      },
+      "china": false,
+      "hainan": false,
+      "net": "2026-12-23T04:45:00Z",
+      "precision": "Minute",
+      "country_code": "NZL",
+      "site": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand"
+    },
+    {
+      "at": "2026-12-22T23:03:03Z",
+      "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
+      "name": "Vega-C | IRIDE 1",
+      "type": "changed",
+      "fields": [
+        "net",
+        "precision",
+        "status"
+      ],
+      "before": {
+        "net": "2026-12-26T09:44:25Z",
+        "precision": "Second",
+        "status": "To Be Confirmed"
+      },
+      "after": {
+        "net": "2026-12-31T00:00:00Z",
+        "precision": "Month",
+        "status": "To Be Determined"
+      },
+      "china": false,
+      "hainan": false,
+      "net": "2026-12-31T00:00:00Z",
+      "precision": "Month",
+      "country_code": "GUF",
+      "site": "Guiana Space Centre, French Guiana"
+    },
+    {
+      "at": "2026-12-22T23:03:03Z",
+      "id": "22e117bf-041c-49d5-9d09-7b180036e143",
+      "name": "Ariane 62 | Metop-SG B1",
+      "type": "changed",
+      "fields": [
+        "net",
+        "precision",
+        "status"
+      ],
+      "before": {
+        "net": "2026-12-23T00:36:00Z",
+        "precision": "Minute",
+        "status": "Go for Launch"
+      },
+      "after": {
+        "net": "2027-01-31T00:00:00Z",
+        "precision": "Month",
+        "status": "To Be Determined"
+      },
+      "china": false,
+      "hainan": false,
+      "net": "2027-01-31T00:00:00Z",
+      "precision": "Month",
+      "country_code": "GUF",
+      "site": "Guiana Space Centre, French Guiana"
+    },
     {
       "at": "2026-12-22T13:56:53Z",
       "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
@@ -6137,78 +6215,6 @@
       "before": {
         "net": "2026-12-31T00:00:00Z",
         "precision": "Quarter 4"
-      },
-      "after": {
-        "net": "2027-12-31T00:00:00Z",
-        "precision": "Year"
-      },
-      "china": false,
-      "hainan": false,
-      "net": "2027-12-31T00:00:00Z",
-      "precision": "Year",
-      "country_code": "USA",
-      "site": "Vandenberg SFB, CA, USA"
-    },
-    {
-      "at": "2026-11-12T00:40:20Z",
-      "id": "d47cbca4-48c1-455a-b357-f156833b189e",
-      "name": "Firefly Alpha Block 2 | ConnectedCosmos Launch 2",
-      "type": "changed",
-      "fields": [
-        "net",
-        "precision"
-      ],
-      "before": {
-        "net": "2026-12-31T00:00:00Z",
-        "precision": "Quarter 4"
-      },
-      "after": {
-        "net": "2027-12-31T00:00:00Z",
-        "precision": "Year"
-      },
-      "china": false,
-      "hainan": false,
-      "net": "2027-12-31T00:00:00Z",
-      "precision": "Year",
-      "country_code": "USA",
-      "site": "Vandenberg SFB, CA, USA"
-    },
-    {
-      "at": "2026-11-12T00:40:20Z",
-      "id": "c71bc50d-de5f-48ea-8a74-0503871eaaf7",
-      "name": "Firefly Alpha Block 2 | ConnectedCosmos Launch 3",
-      "type": "changed",
-      "fields": [
-        "net",
-        "precision"
-      ],
-      "before": {
-        "net": "2027-02-28T00:00:00Z",
-        "precision": "Quarter 1"
-      },
-      "after": {
-        "net": "2027-12-31T00:00:00Z",
-        "precision": "Year"
-      },
-      "china": false,
-      "hainan": false,
-      "net": "2027-12-31T00:00:00Z",
-      "precision": "Year",
-      "country_code": "USA",
-      "site": "Vandenberg SFB, CA, USA"
-    },
-    {
-      "at": "2026-11-12T00:40:20Z",
-      "id": "80b587cd-ca6f-4b8f-b026-1d02889a1019",
-      "name": "Firefly Alpha Block 2 | ConnectedCosmos Launch 4",
-      "type": "changed",
-      "fields": [
-        "net",
-        "precision"
-      ],
-      "before": {
-        "net": "2027-04-30T00:00:00Z",
-        "precision": "Quarter 2"
       },
       "after": {
         "net": "2027-12-31T00:00:00Z",
