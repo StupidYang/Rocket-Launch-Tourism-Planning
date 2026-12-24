@@ -1,6 +1,30 @@
 {
-  "updated_at": "2026-12-23T22:53:56Z",
+  "updated_at": "2026-12-24T05:59:33Z",
   "items": [
+    {
+      "at": "2026-12-24T05:59:33Z",
+      "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
+      "name": "Falcon 9 Block 5 | Starlink Group 15-21",
+      "type": "changed",
+      "fields": [
+        "net",
+        "precision"
+      ],
+      "before": {
+        "net": "2026-12-23T23:08:47Z",
+        "precision": "Second"
+      },
+      "after": {
+        "net": "2026-12-26T19:18:00Z",
+        "precision": "Minute"
+      },
+      "china": false,
+      "hainan": false,
+      "net": "2026-12-26T19:18:00Z",
+      "precision": "Minute",
+      "country_code": "USA",
+      "site": "Vandenberg SFB, CA, USA"
+    },
     {
       "at": "2026-12-23T22:53:56Z",
       "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
@@ -6198,36 +6222,6 @@
       "precision": "Minute",
       "country_code": "USA",
       "site": "Vandenberg SFB, CA, USA"
-    },
-    {
-      "at": "2026-11-12T23:37:10Z",
-      "id": "bff2fc91-eddd-4dfc-af26-ac0674cfab4d",
-      "name": "Soyuz 2.1b/Fregat-M | MKA Kinosputnik, KOEN and others",
-      "type": "changed",
-      "fields": [
-        "name",
-        "net",
-        "precision",
-        "status"
-      ],
-      "before": {
-        "name": "Soyuz 2.1a/Fregat-M | MKA Kinosputnik, KOEN and others",
-        "net": "2027-12-31T00:00:00Z",
-        "precision": "Year",
-        "status": "To Be Determined"
-      },
-      "after": {
-        "name": "Soyuz 2.1b/Fregat-M | MKA Kinosputnik, KOEN and others",
-        "net": "2026-11-14T00:50:00Z",
-        "precision": "Hour",
-        "status": "Go for Launch"
-      },
-      "china": false,
-      "hainan": false,
-      "net": "2026-11-14T00:50:00Z",
-      "precision": "Hour",
-      "country_code": "RUS",
-      "site": "Vostochny Cosmodrome, Siberia, Russian Federation"
     }
   ]
 }
