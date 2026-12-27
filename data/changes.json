@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-26T21:46:36Z",
+  "updated_at": "2026-12-27T05:40:46Z",
   "items": [
+    {
+      "at": "2026-12-27T05:40:46Z",
+      "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
+      "name": "Falcon 9 Block 5 | Starlink Group 15-21",
+      "type": "removed",
+      "fields": [],
+      "china": false,
+      "hainan": false,
+      "net": "2026-12-26T22:28:02Z",
+      "precision": "Second",
+      "country_code": "USA",
+      "site": "Vandenberg SFB, CA, USA"
+    },
+    {
+      "at": "2026-12-27T05:40:46Z",
+      "id": "fa12ae06-9a43-447b-836b-977e5a3fdc97",
+      "name": "Smart Dragon 3 | Geely Constellation Group 07?",
+      "type": "removed",
+      "fields": [],
+      "china": true,
+      "hainan": false,
+      "net": "2026-12-27T00:50:00Z",
+      "precision": "Hour",
+      "country_code": "CHN",
+      "site": "Haiyang Oriental Spaceport"
+    },
     {
       "at": "2026-12-26T21:46:36Z",
       "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
@@ -6219,43 +6245,6 @@
       "china": true,
       "hainan": false,
       "net": "2026-11-18T22:50:00Z",
-      "precision": "Hour",
-      "country_code": "CHN",
-      "site": "Taiyuan Satellite Launch Center, People's Republic of China"
-    },
-    {
-      "at": "2026-11-18T20:29:22Z",
-      "id": "a2975167-7c6f-4403-99e1-b40df17c8140",
-      "name": "Long March 8A | SatNet LEO Group TBD?",
-      "type": "changed",
-      "fields": [
-        "net",
-        "status"
-      ],
-      "before": {
-        "net": "2026-11-20T11:00:00Z",
-        "status": "To Be Confirmed"
-      },
-      "after": {
-        "net": "2026-11-20T11:59:00Z",
-        "status": "Go for Launch"
-      },
-      "china": true,
-      "hainan": true,
-      "net": "2026-11-20T11:59:00Z",
-      "precision": "Hour",
-      "country_code": "CHN",
-      "site": "Wenchang Space Launch Site, People's Republic of China"
-    },
-    {
-      "at": "2026-11-18T20:29:22Z",
-      "id": "13270554-4bdb-42ae-916f-1bb54492204f",
-      "name": "Long March 6C | Unknown Payload",
-      "type": "added",
-      "fields": [],
-      "china": true,
-      "hainan": false,
-      "net": "2026-11-21T03:50:00Z",
       "precision": "Hour",
       "country_code": "CHN",
       "site": "Taiyuan Satellite Launch Center, People's Republic of China"
