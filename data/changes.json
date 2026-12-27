@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-27T05:40:46Z",
+  "updated_at": "2026-12-27T13:11:21Z",
   "items": [
+    {
+      "at": "2026-12-27T13:11:21Z",
+      "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
+      "name": "Electron | BlackSky Gen-3 7",
+      "type": "removed",
+      "fields": [],
+      "china": false,
+      "hainan": false,
+      "net": "2026-12-27T12:15:00Z",
+      "precision": "Hour",
+      "country_code": "NZL",
+      "site": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand"
+    },
     {
       "at": "2026-12-27T05:40:46Z",
       "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
@@ -6235,19 +6248,6 @@
       "precision": "Second",
       "country_code": "USA",
       "site": "Vandenberg SFB, CA, USA"
-    },
-    {
-      "at": "2026-11-19T00:38:16Z",
-      "id": "e0a11eb1-0bda-4872-b36b-140247fd5c60",
-      "name": "Long March 2D | Unknown Payload",
-      "type": "removed",
-      "fields": [],
-      "china": true,
-      "hainan": false,
-      "net": "2026-11-18T22:50:00Z",
-      "precision": "Hour",
-      "country_code": "CHN",
-      "site": "Taiyuan Satellite Launch Center, People's Republic of China"
     }
   ]
 }
