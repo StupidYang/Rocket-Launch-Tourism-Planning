@@ -1,6 +1,104 @@
 {
-  "updated_at": "2026-12-29T00:55:00Z",
+  "updated_at": "2026-12-29T07:01:28Z",
   "items": [
+    {
+      "at": "2026-12-29T07:01:28Z",
+      "id": "9c377972-9088-401f-bd63-c324c6941981",
+      "name": "PSLV | TRISHNA",
+      "type": "changed",
+      "fields": [
+        "name",
+        "precision"
+      ],
+      "before": {
+        "name": "PSLV | ConnectedCosmos",
+        "precision": "Year"
+      },
+      "after": {
+        "name": "PSLV | TRISHNA",
+        "precision": "Month"
+      },
+      "china": false,
+      "hainan": false,
+      "net": "2027-12-31T00:00:00Z",
+      "precision": "Month",
+      "country_code": "IND",
+      "site": "Satish Dhawan Space Centre, India"
+    },
+    {
+      "at": "2026-12-29T07:01:28Z",
+      "id": "36c05136-e9c5-4d50-ae8e-8a2d38710071",
+      "name": "PSLV | HRSAT",
+      "type": "changed",
+      "fields": [
+        "name",
+        "net",
+        "precision"
+      ],
+      "before": {
+        "name": "PSLV | RISAT-2A",
+        "net": "2027-12-31T00:00:00Z",
+        "precision": "Year"
+      },
+      "after": {
+        "name": "PSLV | HRSAT",
+        "net": "2028-04-30T00:00:00Z",
+        "precision": "Month"
+      },
+      "china": false,
+      "hainan": false,
+      "net": "2028-04-30T00:00:00Z",
+      "precision": "Month",
+      "country_code": "IND",
+      "site": "Satish Dhawan Space Centre, India"
+    },
+    {
+      "at": "2026-12-29T07:01:28Z",
+      "id": "022fe31e-86de-4deb-b1c4-fdce9788cb08",
+      "name": "Vega-C | Sentinel-2D",
+      "type": "added",
+      "fields": [],
+      "china": false,
+      "hainan": false,
+      "net": "2029-03-31T00:00:00Z",
+      "precision": "Month",
+      "country_code": "GUF",
+      "site": "Guiana Space Centre, French Guiana"
+    },
+    {
+      "at": "2026-12-29T07:01:28Z",
+      "id": "864a7cec-d672-43fa-8a20-6d29be66f1ce",
+      "name": "Vega-C | Sentinel-3D",
+      "type": "changed",
+      "fields": [
+        "net"
+      ],
+      "before": {
+        "net": "2028-12-31T00:00:00Z"
+      },
+      "after": {
+        "net": "2029-09-30T00:00:00Z"
+      },
+      "china": false,
+      "hainan": false,
+      "net": "2029-09-30T00:00:00Z",
+      "precision": "Month",
+      "country_code": "GUF",
+      "site": "Guiana Space Centre, French Guiana"
+    },
+    {
+      "at": "2026-12-29T07:01:28Z",
+      "id": "8e6ca4d7-cd41-4659-af52-e2a01b9d8cd7",
+      "name": "Vega-C | TRUTHS",
+      "type": "removed",
+      "fields": [],
+      "china": false,
+      "hainan": false,
+      "net": "2030-12-31T00:00:00Z",
+      "precision": "Year",
+      "country_code": "GUF",
+      "site": "Guiana Space Centre, French Guiana"
+    },
     {
       "at": "2026-12-29T00:55:00Z",
       "id": "d11cff9e-f314-4471-89dd-7e4036cd7457",
@@ -5996,104 +6094,6 @@
       "precision": "Hour",
       "country_code": "GUF",
       "site": "Guiana Space Centre, French Guiana"
-    },
-    {
-      "at": "2026-11-23T00:39:10Z",
-      "id": "8dd5de11-831b-445f-86f0-bffefe0550d9",
-      "name": "Soyuz 2.1b | Progress MS-36 (97P)",
-      "type": "changed",
-      "fields": [
-        "net"
-      ],
-      "before": {
-        "net": "2026-11-24T05:03:00Z"
-      },
-      "after": {
-        "net": "2026-11-24T10:13:00Z"
-      },
-      "china": false,
-      "hainan": false,
-      "net": "2026-11-24T10:13:00Z",
-      "precision": "Minute",
-      "country_code": "KAZ",
-      "site": "Baikonur Cosmodrome, Republic of Kazakhstan"
-    },
-    {
-      "at": "2026-11-22T19:35:46Z",
-      "id": "dff42a2e-f047-48d7-b260-3888d3a4fe33",
-      "name": "Spectrum | AT-Astra and Others (Spectrum Flight 3)",
-      "type": "changed",
-      "fields": [
-        "net",
-        "precision",
-        "status"
-      ],
-      "before": {
-        "net": "2026-11-26T20:00:00Z",
-        "precision": "Hour",
-        "status": "To Be Confirmed"
-      },
-      "after": {
-        "net": "2026-12-31T00:00:00Z",
-        "precision": "Quarter 4",
-        "status": "To Be Determined"
-      },
-      "china": false,
-      "hainan": false,
-      "net": "2026-12-31T00:00:00Z",
-      "precision": "Quarter 4",
-      "country_code": "NOR",
-      "site": "Andøya Spaceport"
-    },
-    {
-      "at": "2026-11-22T19:35:46Z",
-      "id": "951a341f-236b-42fe-a667-4ab2fcf36eac",
-      "name": "Falcon 9 Block 5 | NROL-136",
-      "type": "removed",
-      "fields": [],
-      "china": false,
-      "hainan": false,
-      "net": "2026-11-22T12:23:56Z",
-      "precision": "Second",
-      "country_code": "USA",
-      "site": "Vandenberg SFB, CA, USA"
-    },
-    {
-      "at": "2026-11-22T00:39:24Z",
-      "id": "951a341f-236b-42fe-a667-4ab2fcf36eac",
-      "name": "Falcon 9 Block 5 | NROL-136",
-      "type": "changed",
-      "fields": [
-        "net",
-        "precision"
-      ],
-      "before": {
-        "net": "2026-11-22T12:16:00Z",
-        "precision": "Minute"
-      },
-      "after": {
-        "net": "2026-11-22T12:23:56Z",
-        "precision": "Second"
-      },
-      "china": false,
-      "hainan": false,
-      "net": "2026-11-22T12:23:56Z",
-      "precision": "Second",
-      "country_code": "USA",
-      "site": "Vandenberg SFB, CA, USA"
-    },
-    {
-      "at": "2026-11-21T07:03:26Z",
-      "id": "76617033-4dc0-4448-b50c-e5b0d5a18539",
-      "name": "Falcon 9 Block 5 | USSF-317",
-      "type": "removed",
-      "fields": [],
-      "china": false,
-      "hainan": false,
-      "net": "2026-11-21T04:20:35Z",
-      "precision": "Second",
-      "country_code": "USA",
-      "site": "Vandenberg SFB, CA, USA"
     }
   ]
 }
