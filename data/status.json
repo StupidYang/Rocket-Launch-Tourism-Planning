@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-28T22:24:36Z",
-  "last_success_at": "2026-12-28T22:24:36Z",
+  "last_attempt_at": "2026-12-29T00:55:00Z",
+  "last_success_at": "2026-12-29T00:55:00Z",
   "state": "ok",
-  "message": "完整获取471条源记录，显示471条待发任务；5页",
+  "message": "完整获取483条源记录，显示483条待发任务；5页",
   "schedule": "每6小时，UTC 00:17/06:17/12:17/18:17；调度可能延迟",
-  "run_url": "https://github.com/StupidYang/Rocket-Launch-Tourism-Planning/actions/runs/52398573383"
+  "run_url": "https://github.com/StupidYang/Rocket-Launch-Tourism-Planning/actions/runs/52420741408"
 }
