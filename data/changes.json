@@ -1,6 +1,27 @@
 {
-  "updated_at": "2026-12-30T19:28:42Z",
+  "updated_at": "2026-12-31T00:32:37Z",
   "items": [
+    {
+      "at": "2026-12-31T00:32:37Z",
+      "id": "0825dab9-0f0f-4855-818e-3e88038d5799",
+      "name": "Falcon 9 Block 5 | USSF-494",
+      "type": "changed",
+      "fields": [
+        "net"
+      ],
+      "before": {
+        "net": "2027-01-04T00:11:00Z"
+      },
+      "after": {
+        "net": "2027-01-08T23:02:00Z"
+      },
+      "china": false,
+      "hainan": false,
+      "net": "2027-01-08T23:02:00Z",
+      "precision": "Minute",
+      "country_code": "USA",
+      "site": "Vandenberg SFB, CA, USA"
+    },
     {
       "at": "2026-12-30T19:28:42Z",
       "id": "c277ebf9-3ce3-49d6-b212-2f350a2b89ee",
@@ -6001,27 +6022,6 @@
       "at": "2026-11-24T22:24:05Z",
       "id": "fcbc4550-e69e-4458-a9e6-4a5b6b6b15a5",
       "name": "Vulcan | SDA Tranche 1 Tracking Layer E",
-      "type": "changed",
-      "fields": [
-        "net"
-      ],
-      "before": {
-        "net": "2026-12-31T00:00:00Z"
-      },
-      "after": {
-        "net": "2027-12-31T00:00:00Z"
-      },
-      "china": false,
-      "hainan": false,
-      "net": "2027-12-31T00:00:00Z",
-      "precision": "Year",
-      "country_code": "USA",
-      "site": "Vandenberg SFB, CA, USA"
-    },
-    {
-      "at": "2026-11-24T22:24:05Z",
-      "id": "1e74ee8f-c0fe-4ad6-9db3-26ae953d8a2e",
-      "name": "Vulcan | SDA Tranche 2 Transport Layer B",
       "type": "changed",
       "fields": [
         "net"
