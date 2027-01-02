@@ -2,7 +2,7 @@
   "schema_version": 1,
   "source": "The Space Devs / Launch Library 2",
   "source_url": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/?limit=100&mode=normal&hide_recent_previous=true",
-  "fetched_at": "2027-01-02T06:04:57Z",
+  "fetched_at": "2027-01-02T13:38:53Z",
   "source_count": 495,
   "fetched_count": 495,
   "pages": 5,
@@ -59,7 +59,7 @@
       "status": "Go for Launch",
       "status_abbrev": "Go",
       "source_updated_at": "2026-12-30T20:37:23Z",
-      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/0825dab9-0f0f-4855-818e-3e88038d5799/?format=json",
+      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/0825dab9-0f0f-4855-818e-3e88038d5799/",
       "source_level": "third-party",
       "slug": "falcon-9-block-5-ussf-494"
     },
@@ -113,7 +113,7 @@
       "status": "Go for Launch",
       "status_abbrev": "Go",
       "source_updated_at": "2026-12-07T16:58:06Z",
-      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/21561fba-dc41-41b3-9d18-e13339fc3396/",
+      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/21561fba-dc41-41b3-9d18-e13339fc3396/?format=json",
       "source_level": "third-party",
       "slug": "h3-30-igs-optical-time-diversification-1"
     },
@@ -167,7 +167,7 @@
       "status": "To Be Confirmed",
       "status_abbrev": "TBC",
       "source_updated_at": "2026-12-23T14:29:54Z",
-      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/2827cda3-4066-4607-a3f5-2baac564cafd/",
+      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/2827cda3-4066-4607-a3f5-2baac564cafd/?format=json",
       "source_level": "third-party",
       "slug": "long-march-12-satnet-leo-group-tbd"
     },
@@ -194,7 +194,7 @@
       "status": "Go for Launch",
       "status_abbrev": "Go",
       "source_updated_at": "2026-12-29T19:38:39Z",
-      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/07e945c1-2ec6-4d29-a500-1afbe920440f/",
+      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/07e945c1-2ec6-4d29-a500-1afbe920440f/?format=json",
       "source_level": "third-party",
       "slug": "atlas-v-n22-starliner-1"
     },
@@ -221,7 +221,7 @@
       "status": "Go for Launch",
       "status_abbrev": "Go",
       "source_updated_at": "2026-11-24T11:40:25Z",
-      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/7149bbf6-bf27-4115-bb19-8c7c7b93fad9/",
+      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/7149bbf6-bf27-4115-bb19-8c7c7b93fad9/?format=json",
       "source_level": "third-party",
       "slug": "kairos-jsdf-sda-demonstration-satellite"
     },
@@ -437,7 +437,7 @@
       "status": "To Be Determined",
       "status_abbrev": "TBD",
       "source_updated_at": "2026-09-16T12:51:16Z",
-      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/3ac1bd74-bf9a-4afe-ae00-3e1d180142dd/",
+      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/3ac1bd74-bf9a-4afe-ae00-3e1d180142dd/?format=json",
       "source_level": "third-party",
       "slug": "astra-rocket-4-maiden-flight"
     },
@@ -491,7 +491,7 @@
       "status": "To Be Determined",
       "status_abbrev": "TBD",
       "source_updated_at": "2026-09-11T21:29:13Z",
-      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/d1a3807e-f304-467c-a095-e08b86924347/",
+      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/d1a3807e-f304-467c-a095-e08b86924347/?format=json",
       "source_level": "third-party",
       "slug": "firefly-alpha-block-2-quicksounder"
     },
@@ -572,7 +572,7 @@
       "status": "To Be Determined",
       "status_abbrev": "TBD",
       "source_updated_at": "2026-03-16T21:04:19Z",
-      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/8d066e3a-ed12-4997-a5f4-3bc13cf5c8a2/",
+      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/8d066e3a-ed12-4997-a5f4-3bc13cf5c8a2/?format=json",
       "source_level": "third-party",
       "slug": "falcon-9-block-5-sicral-3a"
     },
@@ -599,7 +599,7 @@
       "status": "To Be Determined",
       "status_abbrev": "TBD",
       "source_updated_at": "2026-09-30T06:39:42Z",
-      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/22023c17-c196-4b56-bfd4-7fc5e9db84c0/",
+      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/22023c17-c196-4b56-bfd4-7fc5e9db84c0/?format=json",
       "source_level": "third-party",
       "slug": "falcon-9-block-5-transporter-19-dedicated-sso-ride"
     },
@@ -626,7 +626,7 @@
       "status": "To Be Determined",
       "status_abbrev": "TBD",
       "source_updated_at": "2026-12-26T11:41:59Z",
-      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/d3bd7fb2-fac6-49fc-ae52-cee07d2fde67/",
+      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/d3bd7fb2-fac6-49fc-ae52-cee07d2fde67/?format=json",
       "source_level": "third-party",
       "slug": "falcon-heavy-griffin-mission-one"
     },
@@ -653,7 +653,7 @@
       "status": "To Be Determined",
       "status_abbrev": "TBD",
       "source_updated_at": "2026-12-17T18:12:45Z",
-      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/a5e81552-ecdd-4d89-b6bd-b594e22ca891/",
+      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/a5e81552-ecdd-4d89-b6bd-b594e22ca891/?format=json",
       "source_level": "third-party",
       "slug": "new-glenn-raven-1"
     },
@@ -707,7 +707,7 @@
       "status": "To Be Determined",
       "status_abbrev": "TBD",
       "source_updated_at": "2026-07-30T17:56:22Z",
-      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/0c69c87a-a253-4cdd-b83f-f434ff0f666b/?format=json",
+      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/0c69c87a-a253-4cdd-b83f-f434ff0f666b/",
       "source_level": "third-party",
       "slug": "soyuz-21a-soyuz-ms-30"
     },
@@ -734,7 +734,7 @@
       "status": "To Be Determined",
       "status_abbrev": "TBD",
       "source_updated_at": "2025-12-10T18:29:21Z",
-      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/c73425e7-d668-4b80-b123-39cff09b31d7/?format=json",
+      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/c73425e7-d668-4b80-b123-39cff09b31d7/",
       "source_level": "third-party",
       "slug": "ariane-62-galileo-l16-foc-fm29-fm30"
     },
@@ -761,7 +761,7 @@
       "status": "To Be Determined",
       "status_abbrev": "TBD",
       "source_updated_at": "2026-06-26T04:53:01Z",
-      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/eda0f3bb-3a5e-438f-bdba-9dab2a86c281/?format=json",
+      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/eda0f3bb-3a5e-438f-bdba-9dab2a86c281/",
       "source_level": "third-party",
       "slug": "electron-tsis-2"
     },
@@ -788,7 +788,7 @@
       "status": "To Be Determined",
       "status_abbrev": "TBD",
       "source_updated_at": "2026-06-26T02:43:50Z",
-      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/304b8810-9c89-47ee-a21a-05559fcf14af/?format=json",
+      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/304b8810-9c89-47ee-a21a-05559fcf14af/",
       "source_level": "third-party",
       "slug": "eris-1-flight-two"
     },
@@ -869,7 +869,7 @@
       "status": "To Be Determined",
       "status_abbrev": "TBD",
       "source_updated_at": "2026-12-18T14:17:48Z",
-      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/e61d353c-db55-4a57-8184-0fab187231e6/?format=json",
+      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/e61d353c-db55-4a57-8184-0fab187231e6/",
       "source_level": "third-party",
       "slug": "falcon-9-block-5-globalstar-2-r-mission-2-x-9"
     },
@@ -896,7 +896,7 @@
       "status": "To Be Determined",
       "status_abbrev": "TBD",
       "source_updated_at": "2026-01-20T20:07:01Z",
-      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/4cc61288-6f94-41de-8fd5-7fe4d72aedfb/?format=json",
+      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/4cc61288-6f94-41de-8fd5-7fe4d72aedfb/",
       "source_level": "third-party",
       "slug": "falcon-9-block-5-haven-1"
     },
@@ -950,7 +950,7 @@
       "status": "To Be Determined",
       "status_abbrev": "TBD",
       "source_updated_at": "2026-08-20T20:12:53Z",
-      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/bb34dbf6-9b46-400a-94d6-a0b6dbd6cb03/?format=json",
+      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/bb34dbf6-9b46-400a-94d6-a0b6dbd6cb03/",
       "source_level": "third-party",
       "slug": "falcon-9-block-5-wsf-m2-blaze-2-ussf-178"
     },
@@ -977,7 +977,7 @@
       "status": "To Be Determined",
       "status_abbrev": "TBD",
       "source_updated_at": "2027-01-01T18:25:31Z",
-      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/dfac5ab7-7017-454f-b6cf-eeed277a97b5/?format=json",
+      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/dfac5ab7-7017-454f-b6cf-eeed277a97b5/",
       "source_level": "third-party",
       "slug": "lvm-3-gaganyaan-g1"
     },
@@ -1004,7 +1004,7 @@
       "status": "To Be Determined",
       "status_abbrev": "TBD",
       "source_updated_at": "2026-12-10T13:43:16Z",
-      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/f0460950-3cb6-4889-8cbe-707f063d0565/?format=json",
+      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/f0460950-3cb6-4889-8cbe-707f063d0565/",
       "source_level": "third-party",
       "slug": "new-glenn-bluebird-17-19-block-2-12-14"
     },
@@ -1031,7 +1031,7 @@
       "status": "To Be Determined",
       "status_abbrev": "TBD",
       "source_updated_at": "2026-06-19T05:50:07Z",
-      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/98ec4234-8c4e-4365-b6c5-6b89da53f8dd/?format=json",
+      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/98ec4234-8c4e-4365-b6c5-6b89da53f8dd/",
       "source_level": "third-party",
       "slug": "new-glenn-blue-moon-pathfinder"
     },
@@ -1085,7 +1085,7 @@
       "status": "To Be Determined",
       "status_abbrev": "TBD",
       "source_updated_at": "2026-11-24T19:55:31Z",
-      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/90232cff-15ff-4755-8a56-4ed544767665/?format=json",
+      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/90232cff-15ff-4755-8a56-4ed544767665/",
       "source_level": "third-party",
       "slug": "pslv-xl-eos-10-oceansat-3a"
     },
@@ -1220,7 +1220,7 @@
       "status": "To Be Determined",
       "status_abbrev": "TBD",
       "source_updated_at": "2026-09-30T06:31:06Z",
-      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/d89815f1-7cc8-4dad-b3c4-5db80a9f4c01/?format=json",
+      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/d89815f1-7cc8-4dad-b3c4-5db80a9f4c01/",
       "source_level": "third-party",
       "slug": "falcon-9-block-5-bandwagon-6-dedicated-mid-inclina"
     },
@@ -1247,7 +1247,7 @@
       "status": "To Be Determined",
       "status_abbrev": "TBD",
       "source_updated_at": "2026-11-09T18:35:26Z",
-      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/0d7dd3ae-0750-49be-a6ef-db40fd6ec5a5/?format=json",
+      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/0d7dd3ae-0750-49be-a6ef-db40fd6ec5a5/",
       "source_level": "third-party",
       "slug": "falcon-9-block-5-turkish-lunar-mission-1-tlm-1"
     },
@@ -1355,7 +1355,7 @@
       "status": "To Be Determined",
       "status_abbrev": "TBD",
       "source_updated_at": "2026-07-08T00:28:01Z",
-      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/9642cfef-4687-495a-af2e-2ac81fa1e12a/?format=json",
+      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/9642cfef-4687-495a-af2e-2ac81fa1e12a/",
       "source_level": "third-party",
       "slug": "falcon-9-block-5-kompsat-7a"
     },
@@ -1463,7 +1463,7 @@
       "status": "To Be Determined",
       "status_abbrev": "TBD",
       "source_updated_at": "2026-12-28T17:39:09Z",
-      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/b97ec300-56b8-49b1-9a17-43b06bcae6f1/?format=json",
+      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/b97ec300-56b8-49b1-9a17-43b06bcae6f1/",
       "source_level": "third-party",
       "slug": "starship-spacex-hls-leo-demo"
     },
@@ -1490,7 +1490,7 @@
       "status": "To Be Determined",
       "status_abbrev": "TBD",
       "source_updated_at": "2026-09-11T11:50:40Z",
-      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/02e34864-4363-4056-b884-9d4a7a9cd5e8/?format=json",
+      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/02e34864-4363-4056-b884-9d4a7a9cd5e8/",
       "source_level": "third-party",
       "slug": "falcon-9-block-5-trinity"
     },
@@ -1598,7 +1598,7 @@
       "status": "To Be Determined",
       "status_abbrev": "TBD",
       "source_updated_at": "2026-06-04T16:03:35Z",
-      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/3631c659-b638-45bc-9115-a2cb7373b9d0/",
+      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/3631c659-b638-45bc-9115-a2cb7373b9d0/?format=json",
       "source_level": "third-party",
       "slug": "spectrum-tom-jerry"
     },
@@ -1760,7 +1760,7 @@
       "status": "To Be Determined",
       "status_abbrev": "TBD",
       "source_updated_at": "2026-12-18T14:17:09Z",
-      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/dca8749f-1552-485a-8061-f1ad79055b8d/?format=json",
+      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/dca8749f-1552-485a-8061-f1ad79055b8d/",
       "source_level": "third-party",
       "slug": "falcon-9-block-5-sda-tranche-1-tracking-layer-c"
     },
@@ -1787,7 +1787,7 @@
       "status": "To Be Determined",
       "status_abbrev": "TBD",
       "source_updated_at": "2026-12-18T14:17:28Z",
-      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/a9ee8337-127d-4f17-9e3a-a07999f80099/?format=json",
+      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/a9ee8337-127d-4f17-9e3a-a07999f80099/",
       "source_level": "third-party",
       "slug": "falcon-9-block-5-sda-tranche-1-tracking-layer-d"
     },
@@ -1841,7 +1841,7 @@
       "status": "To Be Determined",
       "status_abbrev": "TBD",
       "source_updated_at": "2026-12-18T14:16:34Z",
-      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/c5783e2b-d458-4b99-9936-4043c236190b/?format=json",
+      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/c5783e2b-d458-4b99-9936-4043c236190b/",
       "source_level": "third-party",
       "slug": "falcon-9-block-5-sda-tranche-1-transport-layer-f"
     },
@@ -1868,7 +1868,7 @@
       "status": "To Be Determined",
       "status_abbrev": "TBD",
       "source_updated_at": "2026-11-30T18:45:42Z",
-      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/fc1bd321-e502-4d0f-81f4-1926dece81c6/?format=json",
+      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/fc1bd321-e502-4d0f-81f4-1926dece81c6/",
       "source_level": "third-party",
       "slug": "falcon-9-block-5-victus-surgo"
     },
@@ -2003,7 +2003,7 @@
       "status": "To Be Determined",
       "status_abbrev": "TBD",
       "source_updated_at": "2025-10-04T03:08:35Z",
-      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/c75c006e-43f7-4abd-9c48-2252c2284586/?format=json",
+      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/c75c006e-43f7-4abd-9c48-2252c2284586/",
       "source_level": "third-party",
       "slug": "falcon-9-block-5-ussf-149"
     },
@@ -2030,7 +2030,7 @@
       "status": "To Be Determined",
       "status_abbrev": "TBD",
       "source_updated_at": "2025-10-04T17:45:36Z",
-      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/11e5e716-ba29-4472-815b-0ebf4a126c6e/?format=json",
+      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/11e5e716-ba29-4472-815b-0ebf4a126c6e/",
       "source_level": "third-party",
       "slug": "falcon-heavy-nrol-86"
     },
@@ -2057,7 +2057,7 @@
       "status": "To Be Determined",
       "status_abbrev": "TBD",
       "source_updated_at": "2025-10-04T17:44:47Z",
-      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/1c4ac109-3f35-42a0-9105-3205ae4a38d4/?format=json",
+      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/1c4ac109-3f35-42a0-9105-3205ae4a38d4/",
       "source_level": "third-party",
       "slug": "falcon-heavy-ussf-155"
     },
@@ -2219,7 +2219,7 @@
       "status": "To Be Determined",
       "status_abbrev": "TBD",
       "source_updated_at": "2026-10-29T21:54:01Z",
-      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/ce1317de-ec94-4479-9b28-38ebf11f13ae/?format=json",
+      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/ce1317de-ec94-4479-9b28-38ebf11f13ae/",
       "source_level": "third-party",
       "slug": "falcon-9-block-5-telesat-lightspeed-1"
     },
@@ -2273,7 +2273,7 @@
       "status": "To Be Determined",
       "status_abbrev": "TBD",
       "source_updated_at": "2025-09-19T14:14:28Z",
-      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/c07cac30-849b-4e24-91e2-c064e6db456e/?format=json",
+      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/c07cac30-849b-4e24-91e2-c064e6db456e/",
       "source_level": "third-party",
       "slug": "falcon-9-block-5-arabsat-7a"
     },
@@ -2300,7 +2300,7 @@
       "status": "To Be Determined",
       "status_abbrev": "TBD",
       "source_updated_at": "2026-09-30T06:42:53Z",
-      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/a831a433-f60c-4229-864c-b1b0429b1890/?format=json",
+      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/a831a433-f60c-4229-864c-b1b0429b1890/",
       "source_level": "third-party",
       "slug": "falcon-9-block-5-transporter-21-dedicated-sso-ride"
     },
@@ -2327,7 +2327,7 @@
       "status": "To Be Determined",
       "status_abbrev": "TBD",
       "source_updated_at": "2026-03-16T21:05:42Z",
-      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/2b33643b-681b-4616-96a2-f1e986e03615/?format=json",
+      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/2b33643b-681b-4616-96a2-f1e986e03615/",
       "source_level": "third-party",
       "slug": "falcon-9-block-5-sicral-3b"
     },
@@ -2408,7 +2408,7 @@
       "status": "To Be Determined",
       "status_abbrev": "TBD",
       "source_updated_at": "2024-07-23T07:00:38Z",
-      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/d88a9bd5-76c4-4c55-b2eb-8cd3e071b02c/",
+      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/d88a9bd5-76c4-4c55-b2eb-8cd3e071b02c/?format=json",
       "source_level": "third-party",
       "slug": "falcon-9-block-5-jpss-4-joint-polar-satellite-syst"
     },
@@ -2489,7 +2489,7 @@
       "status": "To Be Determined",
       "status_abbrev": "TBD",
       "source_updated_at": "2026-12-16T19:32:17Z",
-      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/388a2d4d-7779-4967-a825-56e751cc5ced/",
+      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/388a2d4d-7779-4967-a825-56e751cc5ced/?format=json",
       "source_level": "third-party",
       "slug": "falcon-9-block-5-muse-multi-slit-solar-explorer"
     },
@@ -2516,7 +2516,7 @@
       "status": "To Be Determined",
       "status_abbrev": "TBD",
       "source_updated_at": "2026-07-05T00:35:34Z",
-      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/f615ff6a-a077-4b89-bb9a-f07c2171b962/",
+      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/f615ff6a-a077-4b89-bb9a-f07c2171b962/?format=json",
       "source_level": "third-party",
       "slug": "falcon-9-block-5-thor-8"
     },
@@ -2597,7 +2597,7 @@
       "status": "To Be Determined",
       "status_abbrev": "TBD",
       "source_updated_at": "2025-12-17T22:04:02Z",
-      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/c5ebc8b1-ae7f-4e8d-8619-99bbe0d8025a/?format=json",
+      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/c5ebc8b1-ae7f-4e8d-8619-99bbe0d8025a/",
       "source_level": "third-party",
       "slug": "new-glenn-blue-moon-pathfinder-mission-2-viper"
     },
@@ -2732,7 +2732,7 @@
       "status": "To Be Determined",
       "status_abbrev": "TBD",
       "source_updated_at": "2024-08-20T08:07:23Z",
-      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/67787be2-7b6b-44df-ab10-8c828900868b/?format=json",
+      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/67787be2-7b6b-44df-ab10-8c828900868b/",
       "source_level": "third-party",
       "slug": "falcon-9-block-5-geo-kompsat-3"
     },
@@ -3002,7 +3002,7 @@
       "status": "To Be Determined",
       "status_abbrev": "TBD",
       "source_updated_at": "2026-12-15T07:35:21Z",
-      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/f9a8c9f6-5dc4-4e83-9876-2a51140ec806/?format=json",
+      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/f9a8c9f6-5dc4-4e83-9876-2a51140ec806/",
       "source_level": "third-party",
       "slug": "electron-iqps-launch-11"
     },
@@ -3110,7 +3110,7 @@
       "status": "To Be Determined",
       "status_abbrev": "TBD",
       "source_updated_at": "2026-12-26T17:40:40Z",
-      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/de3d5d91-f115-4a86-b923-203a91a08735/?format=json",
+      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/de3d5d91-f115-4a86-b923-203a91a08735/",
       "source_level": "third-party",
       "slug": "falcon-9-block-5-axiom-space-mission-5"
     },
@@ -3137,7 +3137,7 @@
       "status": "To Be Determined",
       "status_abbrev": "TBD",
       "source_updated_at": "2026-08-15T05:16:27Z",
-      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/387aadc6-68ca-4090-9be7-d57603ad7c79/?format=json",
+      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/387aadc6-68ca-4090-9be7-d57603ad7c79/",
       "source_level": "third-party",
       "slug": "falcon-9-block-5-blue-ghost-lunar-lander-mission-2"
     },
@@ -3272,7 +3272,7 @@
       "status": "To Be Determined",
       "status_abbrev": "TBD",
       "source_updated_at": "2026-10-23T06:35:46Z",
-      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/4d3943e9-c894-46c4-a318-84d526d0ef40/?format=json",
+      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/4d3943e9-c894-46c4-a318-84d526d0ef40/",
       "source_level": "third-party",
       "slug": "falcon-9-block-5-cygnus-crs-2-ng-22"
     },
@@ -3299,7 +3299,7 @@
       "status": "To Be Determined",
       "status_abbrev": "TBD",
       "source_updated_at": "2026-11-23T18:18:55Z",
-      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/864801e2-48bb-401a-a5d4-89b99cbc0539/",
+      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/864801e2-48bb-401a-a5d4-89b99cbc0539/?format=json",
       "source_level": "third-party",
       "slug": "falcon-9-block-5-cygnus-crs-2-ng-26"
     },
@@ -3488,7 +3488,7 @@
       "status": "To Be Determined",
       "status_abbrev": "TBD",
       "source_updated_at": "2026-11-24T12:36:34Z",
-      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/20fa8dc4-8cab-41cf-b452-98a2620f7e86/",
+      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/20fa8dc4-8cab-41cf-b452-98a2620f7e86/?format=json",
       "source_level": "third-party",
       "slug": "falcon-9-block-5-rivada-2"
     },
@@ -3542,7 +3542,7 @@
       "status": "To Be Determined",
       "status_abbrev": "TBD",
       "source_updated_at": "2026-11-24T12:36:59Z",
-      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/2f31a7f0-968a-448d-b447-333bf0341078/",
+      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/2f31a7f0-968a-448d-b447-333bf0341078/?format=json",
       "source_level": "third-party",
       "slug": "falcon-9-block-5-rivada-4"
     },
@@ -3596,7 +3596,7 @@
       "status": "To Be Determined",
       "status_abbrev": "TBD",
       "source_updated_at": "2026-11-24T12:37:25Z",
-      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/46d6822b-82aa-452c-aa34-80b6f052de84/",
+      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/46d6822b-82aa-452c-aa34-80b6f052de84/?format=json",
       "source_level": "third-party",
       "slug": "falcon-9-block-5-rivada-6"
     },
@@ -3623,7 +3623,7 @@
       "status": "To Be Determined",
       "status_abbrev": "TBD",
       "source_updated_at": "2026-11-24T12:37:37Z",
-      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/1fa3741c-3339-4954-a026-2cd9d36161c0/",
+      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/1fa3741c-3339-4954-a026-2cd9d36161c0/?format=json",
       "source_level": "third-party",
       "slug": "falcon-9-block-5-rivada-7"
     },
@@ -3785,7 +3785,7 @@
       "status": "To Be Determined",
       "status_abbrev": "TBD",
       "source_updated_at": "2026-12-26T17:38:32Z",
-      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/870f6e2b-c440-48c2-9f5a-4b9b9fbc4dd7/?format=json",
+      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/870f6e2b-c440-48c2-9f5a-4b9b9fbc4dd7/",
       "source_level": "third-party",
       "slug": "falcon-9-block-5-sda-tranche-2-tracking-layer-d"
     },
@@ -3839,7 +3839,7 @@
       "status": "To Be Determined",
       "status_abbrev": "TBD",
       "source_updated_at": "2026-12-26T17:35:57Z",
-      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/542a51bb-2351-48b9-98c5-9db130fb4c29/?format=json",
+      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/542a51bb-2351-48b9-98c5-9db130fb4c29/",
       "source_level": "third-party",
       "slug": "falcon-9-block-5-sda-tranche-2-transport-layer-c"
     },
@@ -3947,7 +3947,7 @@
       "status": "To Be Determined",
       "status_abbrev": "TBD",
       "source_updated_at": "2026-12-26T17:36:39Z",
-      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/3624047e-9891-420b-820f-7db4a7570383/",
+      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/3624047e-9891-420b-820f-7db4a7570383/?format=json",
       "source_level": "third-party",
       "slug": "falcon-9-block-5-sda-tranche-2-transport-layer-g"
     },
@@ -4217,7 +4217,7 @@
       "status": "To Be Determined",
       "status_abbrev": "TBD",
       "source_updated_at": "2026-12-18T14:18:08Z",
-      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/4c78e865-8f03-4f47-a081-b507da270d19/",
+      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/4c78e865-8f03-4f47-a081-b507da270d19/?format=json",
       "source_level": "third-party",
       "slug": "falcon-9-block-5-ussf-31"
     },
@@ -4568,7 +4568,7 @@
       "status": "To Be Determined",
       "status_abbrev": "TBD",
       "source_updated_at": "2026-09-26T12:29:19Z",
-      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/220e6d9f-33dc-4533-8a48-535ba4c559e2/",
+      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/220e6d9f-33dc-4533-8a48-535ba4c559e2/?format=json",
       "source_level": "third-party",
       "slug": "gslv-mk-ii-idrss-2"
     },
@@ -4892,7 +4892,7 @@
       "status": "To Be Determined",
       "status_abbrev": "TBD",
       "source_updated_at": "2024-10-18T02:30:23Z",
-      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/7114b2dd-c8c3-41db-9965-06a483d32ea8/?format=api",
+      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/7114b2dd-c8c3-41db-9965-06a483d32ea8/",
       "source_level": "third-party",
       "slug": "lvm-3-chandrayaan-4-first-launch"
     },
@@ -4946,7 +4946,7 @@
       "status": "To Be Determined",
       "status_abbrev": "TBD",
       "source_updated_at": "2026-11-24T19:56:32Z",
-      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/0cf92611-82a8-4095-a0b4-dda2e74b1fff/?format=json",
+      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/0cf92611-82a8-4095-a0b4-dda2e74b1fff/",
       "source_level": "third-party",
       "slug": "lvm-3-gsat-32-gsat-n3"
     },
@@ -5135,7 +5135,7 @@
       "status": "To Be Determined",
       "status_abbrev": "TBD",
       "source_updated_at": "2026-11-20T00:20:09Z",
-      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/ca3d56b7-2175-48e4-9a6a-2ecc9996d96b/?format=json",
+      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/ca3d56b7-2175-48e4-9a6a-2ecc9996d96b/",
       "source_level": "third-party",
       "slug": "new-glenn-amazon-leo-ln-01"
     },
@@ -5999,7 +5999,7 @@
       "status": "To Be Determined",
       "status_abbrev": "TBD",
       "source_updated_at": "2026-11-24T20:01:28Z",
-      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/1e74ee8f-c0fe-4ad6-9db3-26ae953d8a2e/",
+      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/1e74ee8f-c0fe-4ad6-9db3-26ae953d8a2e/?format=json",
       "source_level": "third-party",
       "slug": "vulcan-sda-tranche-2-transport-layer-b"
     },
@@ -6539,7 +6539,7 @@
       "status": "To Be Determined",
       "status_abbrev": "TBD",
       "source_updated_at": "2025-05-31T09:51:37Z",
-      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/054a1928-57dc-4134-b3e3-c4c8728578b3/",
+      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/054a1928-57dc-4134-b3e3-c4c8728578b3/?format=json",
       "source_level": "third-party",
       "slug": "falcon-9-block-5-neo-surveyor"
     },
@@ -6917,7 +6917,7 @@
       "status": "To Be Determined",
       "status_abbrev": "TBD",
       "source_updated_at": "2027-01-01T18:28:09Z",
-      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/6addcdf6-7fe3-4972-b738-b96069295422/",
+      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/6addcdf6-7fe3-4972-b738-b96069295422/?format=json",
       "source_level": "third-party",
       "slug": "lvm-3-gaganyaan-h1"
     },
@@ -7058,8 +7058,8 @@
     },
     {
       "id": "562cb854-99a4-4b29-81c8-2fa14dacae55",
-      "name": "Falcon 9 Block 5 | SEOPS Darkstar-1",
-      "mission": "SEOPS Darkstar-1",
+      "name": "Falcon 9 Block 5 | SEOPS Waymaker-3",
+      "mission": "SEOPS Waymaker-3",
       "rocket": "Falcon 9 Block 5",
       "operator": "SpaceX",
       "operator_type": "Commercial",
@@ -7078,10 +7078,10 @@
       "status_id": 2,
       "status": "To Be Determined",
       "status_abbrev": "TBD",
-      "source_updated_at": "2026-05-27T15:45:17Z",
-      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/562cb854-99a4-4b29-81c8-2fa14dacae55/",
+      "source_updated_at": "2027-01-02T06:54:51Z",
+      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/562cb854-99a4-4b29-81c8-2fa14dacae55/?format=json",
       "source_level": "third-party",
-      "slug": "falcon-9-block-5-seops-darkstar-1"
+      "slug": "falcon-9-block-5-seops-waymaker-3"
     },
     {
       "id": "d7042e81-6420-449d-8154-2611641e9822",
@@ -7430,7 +7430,7 @@
       "status": "To Be Determined",
       "status_abbrev": "TBD",
       "source_updated_at": "2026-09-18T16:32:30Z",
-      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/e0311fa4-cbb2-40c7-b211-d7084bd265fc/?format=json",
+      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/e0311fa4-cbb2-40c7-b211-d7084bd265fc/",
       "source_level": "third-party",
       "slug": "falcon-9-block-5-crew-16"
     },
@@ -8753,7 +8753,7 @@
       "status": "To Be Determined",
       "status_abbrev": "TBD",
       "source_updated_at": "2026-12-28T17:39:21Z",
-      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/17b75859-1630-481b-9985-6eef21dcc9a8/?format=json",
+      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/17b75859-1630-481b-9985-6eef21dcc9a8/",
       "source_level": "third-party",
       "slug": "starship-starlab"
     },
@@ -9698,7 +9698,7 @@
       "status": "To Be Determined",
       "status_abbrev": "TBD",
       "source_updated_at": "2025-10-01T06:52:49Z",
-      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/47cc8616-8c23-4e64-8a73-6e4d4434f3d2/?format=api",
+      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/47cc8616-8c23-4e64-8a73-6e4d4434f3d2/",
       "source_level": "third-party",
       "slug": "electron-strix-launch-20"
     },
@@ -9941,7 +9941,7 @@
       "status": "To Be Determined",
       "status_abbrev": "TBD",
       "source_updated_at": "2026-10-01T21:39:27Z",
-      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/474beef6-7ed0-407b-a8da-f32e2c713e2b/?format=api",
+      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/474beef6-7ed0-407b-a8da-f32e2c713e2b/",
       "source_level": "third-party",
       "slug": "electron-strix-launch-29"
     },
@@ -10643,7 +10643,7 @@
       "status": "To Be Determined",
       "status_abbrev": "TBD",
       "source_updated_at": "2025-04-09T19:04:27Z",
-      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/21aaaf10-d26f-40d9-b6b7-5247c634e254/",
+      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/21aaaf10-d26f-40d9-b6b7-5247c634e254/?format=json",
       "source_level": "third-party",
       "slug": "falcon-9-block-5-nrol-157"
     },
@@ -11831,7 +11831,7 @@
       "status": "To Be Determined",
       "status_abbrev": "TBD",
       "source_updated_at": "2025-04-09T19:16:21Z",
-      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/4c696af0-887c-4ff0-9f16-fed6bebd00bf/?format=api",
+      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/4c696af0-887c-4ff0-9f16-fed6bebd00bf/",
       "source_level": "third-party",
       "slug": "vulcan-gps-iiif-sv02-ussf-49"
     },
@@ -12047,7 +12047,7 @@
       "status": "To Be Determined",
       "status_abbrev": "TBD",
       "source_updated_at": "2026-09-30T02:43:16Z",
-      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/401fcd24-c39d-4398-933a-eccb77da1df9/?format=api",
+      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/401fcd24-c39d-4398-933a-eccb77da1df9/",
       "source_level": "third-party",
       "slug": "vulcan-vc6l-amazon-leo-lv-06"
     },
@@ -12074,7 +12074,7 @@
       "status": "To Be Determined",
       "status_abbrev": "TBD",
       "source_updated_at": "2026-09-30T02:44:21Z",
-      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/404d7b88-56e2-4f7e-9d7c-990d4c335c6d/?format=api",
+      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/404d7b88-56e2-4f7e-9d7c-990d4c335c6d/",
       "source_level": "third-party",
       "slug": "vulcan-vc6l-amazon-leo-lv-07"
     },
@@ -12317,7 +12317,7 @@
       "status": "To Be Determined",
       "status_abbrev": "TBD",
       "source_updated_at": "2026-09-30T03:08:36Z",
-      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/3fcb9bb7-8653-467e-9333-938d6ec47dcf/?format=api",
+      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/3fcb9bb7-8653-467e-9333-938d6ec47dcf/",
       "source_level": "third-party",
       "slug": "vulcan-vc6l-amazon-leo-lv-16"
     },
@@ -12830,7 +12830,7 @@
       "status": "To Be Determined",
       "status_abbrev": "TBD",
       "source_updated_at": "2026-09-30T03:35:43Z",
-      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/4694548e-39c9-4beb-b758-6142e67bd5e3/?format=api",
+      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/4694548e-39c9-4beb-b758-6142e67bd5e3/",
       "source_level": "third-party",
       "slug": "vulcan-vc6l-amazon-leo-lv-35"
     },
